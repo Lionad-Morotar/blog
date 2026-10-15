@@ -6,6 +6,7 @@ description: TypeScript 的核心概念、高级类型、应用实践和工程�
 ## 子领域
 
 * [类型体操](/maps/_typescript/type-gymnastics/type-gymnastics)
+* [satisfies](/maps/_typescript/typescript/satisfies) - 兼容性检查与推导类型解耦，含 as const 边界与函数陷阱
 
 ## 概述
 
