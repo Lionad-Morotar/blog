@@ -9,6 +9,7 @@ Web 动画技术让界面更具活力和表现力。
 - [Blockies Animation](blockies-animation) - 区块链头像动画
 - [GSAP](gsap) - GreenSock Animation Platform 专业动画库
 - [Lottie](lottie) - 跨平台动画解决方案
+- [Rubber-band Effect](rubber-band) - iOS 橡皮筋效应与超界拖拽的饱和曲线
 
 ## 核心概念
 
