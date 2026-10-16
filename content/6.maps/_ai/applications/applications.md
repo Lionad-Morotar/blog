@@ -1,6 +1,6 @@
 ---
 title: Applications
-description: AI 应用场景与实践，涵盖前端影响、学术论文写作和提示工程等领域应用。
+description: AI 应用场景与实践，涵盖前端影响、学术论文写作、提示工程与 AI 落地岗位等领域应用。
 ---
 
 ## Frontend Impact
@@ -52,4 +52,8 @@ Reddit 通过 URL 参数（如 `?tl=fi`）动态翻译帖子，Google 已索引�
 ## Prompt Engineering
 
 * [提示工程](/maps/_ai/applications/prompt-engineering) - DSPy、Instructor、Guidance 等提示编程框架
+
+## Roles
+
+* [FDE：前沿部署工程师](/maps/_ai/applications/fde) - AI 落地交付岗位的角色边界、市场爆发、面试形态与薪酬现实
 
