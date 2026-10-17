@@ -40,6 +40,10 @@ original_path: _ai/agents.md
 * [Claude Agent SDK 使用方式与调用栈](/maps/_ai/agents/claude-agent-sdk)
 * [OpenAI Agents SDK (JavaScript) 发布记录](/maps/_ai/agents/openai-agents-js-releases)
 
+## 托管 Agent 运行时
+
+* [Claude Managed Agents](/maps/_ai/agents/claude-managed-agents)：Messages API 之上的托管运行时、脑手分离三接口、多智能体策略与 15 倍 token 税
+
 ## 治理与政策
 
 * [智能体治理与政策](/maps/_ai/governance/agent-governance)：三部委《智能体规范应用与创新发展实施意见》要点解读
