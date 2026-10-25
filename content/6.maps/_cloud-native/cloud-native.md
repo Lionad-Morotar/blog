@@ -155,6 +155,7 @@ Istio 未来的发展方向就是完善 Ambient Mesh（一种无边车模式的�
 * [Serverless](/maps/_cloud-native/serverless/serverless) - 无服务器计算
 * [硬件架构](/maps/_cloud-native/hardware/hardware) - 云原生硬件与 Arm 架构
 * [Sidecar](/maps/_cloud-native/sidecar/sidecar) - 服务网格与 Sidecar 模式
+* [PaaS](/maps/_cloud-native/paas/zeabur) - 平台即服务与 zeabur-like 方案
 
 ## Domain
 
