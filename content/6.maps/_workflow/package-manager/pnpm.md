@@ -52,6 +52,16 @@ element-plus 2.2.20
 
 将项目打包为 tarball 压缩包（.tgz）。pnpm 12 之前，打包的文件范围和 pnpm publish 一样。
 
+#### workspace 协议在 pack/publish 时被动态替换
+
+pnpm 在打包或发布时动态替换 workspace 依赖，且只发生在这一刻：`workspace:*` 换成工作区里的当前精确版本，
+`workspace:~`、`workspace:^` 换成对应范围（全仓 1.5.0 时分别变成 `~1.5.0`、`^1.5.0`），别名词
+（`workspace:foo@*`）换成 `npm:foo@1.5.0`，相对路径 spec 一并转换。由此推出两条发布纪律：先发依赖方会把打包
+瞬间工作区里的版本烙进产物，被依赖包必须先 bump、先 publish；bump 已落盘而新版本尚未发布时，产出的版本号在
+npm 上不存在，下游安装直接报 ETARGET。`pnpm pack` 可在本地预演替换结果，产物 manifest 里的版本就是下游将看到的。
+
+见：[Workspaces | pnpm](https://pnpm.io/workspaces)
+
 #### pnpm 12 publish 打包向上叠加 monorepo 根 .gitignore
 
 pnpm 12 的 publish 在真实打包时会向上查找并叠加 workspace 根 .gitignore：若根目录忽略了
@@ -80,6 +90,24 @@ publish"路径的验证都是假绿灯。本地预演手段：verdaccio 起本�
 #### shell-emulator
 
 解析 package.json 中的 scripts 时，是否使用内置的 JS 实现的解析器，已支持跨平台语法。默认关闭。
+
+#### pnpm 的设置中枢已收拢进 pnpm-workspace.yaml
+
+定义 node_modules 结构的设置（hoistPattern、publicHoistPattern、nodeLinker、shamefullyHoist 等）只能写在
+pnpm-workspace.yaml，全局配置在 config.yaml，`.npmrc` 只保留认证授权类配置；pnpm 12.15 起 pnpm-workspace.yaml
+还支持 `include` 字段把设置委托给其它文件。旧教程里往 `.npmrc` 写 hoist 配置的做法已失效。
+
+见：[Settings | pnpm](https://pnpm.io/settings)
+
+#### 依赖的构建脚本默认不执行，白名单是供应链攻击面清单
+
+pnpm 10 起默认不执行依赖的 lifecycle 脚本，pnpm 12 演进为 pnpm-workspace.yaml 里的显式权限模型：`allowBuilds`
+与 `permissions` 白名单放行，`pnpm approve-builds` 负责交互写入。症状是 install 全绿，esbuild、sharp 这类靠
+postinstall 下载平台二进制的包在运行期才以怪相报错。同层还有 `minimumReleaseAge`（新发布版本延迟采纳）、
+`trustPolicy`、`blockExoticSubdeps` 等供应链闸门。工程上应把 allowBuilds 名单当代码审查项而不是配置噪音，
+它同时是供应链攻击面清单。
+
+见：[Releases · pnpm](https://github.com/pnpm/pnpm/releases)
 
 #### .pnpmfile.cjs
 

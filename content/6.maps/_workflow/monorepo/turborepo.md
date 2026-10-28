@@ -53,6 +53,17 @@ codegen 配置），与隐式消费的环境变量一样必须手工登记进 in
 
 见：[Caching | Turborepo](https://turborepo.dev/docs/crafting-your-repository/caching)
 
+#### 环境变量只有声明过的才进哈希
+
+与上一条的文件隐式输入同理，环境变量是另一类最常见的哈希漏项。Turborepo 只把显式声明进 `env`/`globalEnv` 的
+环境变量纳入任务哈希，`passThroughEnv` 声明的变量对任务可见却不参与哈希，「能看见」与「参与缓存键」是两个独立
+开关；框架推断会自动补 NEXT_PUBLIC 一类常见变量，自研后端的变量一个都不补。`--env-mode` 这类行为类 flag 本身
+也改变全部任务哈希，根 package.json 依赖的内部包源文件则被折进全局哈希，这解释了「没改任务代码却全量 miss」的
+现象。远程缓存是全体 CI 机器共享的产物池，任何持有写令牌的机器都能影响下游所有构建产物，令牌应按生产凭据管理。
+排查缓存命中异常从 `turbo run build --summarize` 比对哈希输入开始，而不是先怀疑代码。
+
+见：[Caching | Turborepo](https://turborepo.dev/docs/crafting-your-repository/caching)
+
 #### 如何配置 Turborepo 远程缓存？
 
 1. 使用 Vercel 托管（推荐）：`npx turbo login` 登录后启用

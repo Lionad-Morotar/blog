@@ -91,3 +91,13 @@ node_modules
 * pnpm 创造的 node_modules 层级结构会破坏某些依赖依赖了相对路径的依赖的逻辑
 
 见：[精读 pnpm](https://zhuanlan.zhihu.com/p/553804414)
+
+#### 符号链接结构与打包工具的断层，用注入工作区包弥合
+
+workspace 依赖默认以符号链接装进 node_modules，文件物理位置在仓库源码目录或全局虚拟存储；部分打包器与文件追踪
+工具不跨 symlink 追资源，边界处静默丢文件，典型症状是构建产物缺字体样式、Next 容器化后运行期报 MODULE_NOT_FOUND。
+pnpm 的对口解法是注入：`injectWorkspacePackages` 让 workspace 依赖以硬链接副本进 node_modules（代价是损失一部分
+改源码即时生效的体验），`syncInjectedDepsAfterScripts` 指定包重建后同步副本的脚本；`nodeLinker: hoisted` 整体
+退回扁平结构是老工具链的逃逸阀。
+
+见：[Releases · pnpm](https://github.com/pnpm/pnpm/releases)

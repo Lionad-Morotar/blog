@@ -16,6 +16,20 @@ original_path: "/_workflow/monorepo.md"
 
 monorepo 对应 multi-repo，是"把多个仓库放到一个仓库中来管理"这种技术的统称，它可以给不同项目带来一致的工作流，使团队协作更加容易，减小项目的开发和维护成本。
 
+#### 仓库结构而非运行时结构，与单体应用正交
+
+monorepo 描述的是仓库布局而非部署形态，同一个仓库可以容纳多个独立部署、独立发布节奏的应用，与单体应用（monolith）
+是两个正交概念。三种最易混淆的相邻方案：git submodule 与 subtree 仍是多仓库，跨仓变更没有原子性；npm link 加私有
+registry 复制了安装成本与版本漂移问题；工作区（workspace）是包管理器的机制层，monorepo 是仓库策略层，前者是后者
+的实现手段之一。
+
+#### 按五个核心问题分层理解 monorepo 工具链
+
+monorepo 工具链可按五个核心问题分层，每层选型互相独立、可单独替换：包间引用（链接层，workspace 协议与 catalog）、
+依赖安装（安装层，单一 lockfile 与严格 node_modules）、任务调度（编排层，Turborepo 与 Nx 的哈希缓存、受影响过滤）、
+版本发布（发布层，changesets 与 workspace 协议替换）、规模治理（治理层，边界规则、CODEOWNERS 与 Git 性能工具）。
+遇到 monorepo 症状时，工程上应先判断属于哪一层，再谈方案。
+
 #### 使用 monorepo 能解决什么问题？
 
 * 重复编码：不同项目需要维护多套基础建设（Husky、Linter、Test、CI、Sentry、Sonar）
@@ -34,6 +48,16 @@ monorepo 对应 multi-repo，是"把多个仓库放到一个仓库中来管理"�
 
 * [Turborepo](/maps/_workflow/monorepo/turborepo) - Vercel 推出的 Monorepo 构建系统，提供任务管道和远程缓存
 * [Monorepo 工具横评：pnpm、Turborepo、Nx、Rush](https://mp.weixin.qq.com/s/iOMaCN3n6h8e8g2o6JNOjw) - 按严格依赖布局、受影响分析、任务编排与缓存、发布编排、导航与边界、AI 友好度六项能力逐项对照的选型分析
+
+#### 2026 年 10 月的 monorepo 工具版图
+
+截至 2026 年 10 月：pnpm 12.x 保持每周发版、11.x 维护线并行，并长出了 pipeline 编排命令，包管理器与编排器的边界
+在松动；Turborepo 2.11（2026-10-20 发版）仍为 2.x 稳进迭代；Nx 24 刚发布，23.3 引入 Task-Based Affected，方向明显
+agent 化（Polygraph 元 harness、动态任务打包与 Ultracache）；changesets 3.0（2026-08-11）在 publish 时委托各包
+管理器 CLI 处理 workspace 协议；Lerna 10 与 Yarn 4 仍在维护；TypeScript 7（原生编译器）已是 npm latest、7.1 beta
+滚动中，全仓 tsc 的编译成本模型被改写，编排工具的缓存收益需要重新计算。
+
+见：[Releases · pnpm](https://github.com/pnpm/pnpm/releases)
 
 ## Rush
 
