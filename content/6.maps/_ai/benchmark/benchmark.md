@@ -107,4 +107,5 @@ Anthropic 技术博客，2026年3月
 ## Topics
 
 * [伪造基准文梯鉴](./fake-benchmark-triage.md)：created_at 取证、REPL 验码与算术自查，判别"X 任务实测"类文章是否编造
+* [RuneBench](./runebench.md)：RuneScape 长程玩法测 coding agent，峰值速率口径、harness 漂移与 $/hr 成本前沿
 
