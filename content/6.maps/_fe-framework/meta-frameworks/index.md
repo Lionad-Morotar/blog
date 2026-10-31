@@ -6,6 +6,7 @@ description: 基于 UI 框架的全栈开发框架，提供 SSR、SSG、路由�
 
 ## 子领域导航
 
+- [元框架的概念与边界](meta-framework) - 命名由来、四层职责、判据与 2026 现状
 - [Nuxt](nuxt) - 基于 Vue 的全栈框架
 - [Nuxt Security](nuxt-security) - Nuxt 安全模块
 

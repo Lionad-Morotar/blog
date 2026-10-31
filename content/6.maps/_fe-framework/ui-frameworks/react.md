@@ -183,3 +183,22 @@ Thunk 适合简单异步和条件 dispatch；Saga 适合复杂流程、竞态、
 
 横切关系是那些和程序中大部分模块都有联系的部分，它们形成了切面开发的基础单元。
 
+## 服务端渲染
+
+#### App Router 与 RSC 的边界规则
+
+App Router 是 Next.js 13 起的路由层，用 `app/` 目录做文件约定（`page.tsx`、`layout.tsx`、
+`loading.tsx`、`error.tsx`、`route.ts`），布局可嵌套共享。RSC（React Server Components，
+服务端组件）是它的渲染模型：组件默认在服务端执行，发往客户端的是渲染结果（RSC payload），
+不是组件代码，客户端只下载需要交互的那部分 JS。
+
+边界由 `'use client'` 划定，标了的组件及子树进入客户端 bundle，能用 hooks 与事件；没标的留在
+服务端，碰不到浏览器 API，也不能用 useState。跨边界时 props 必须可序列化，RSC payload 比 JSON
+宽，能带 Date、Map、Set、Promise 引用，带不了函数；函数要跨边界走 Server Actions（`'use server'`）。
+
+RSC 把「哪部分在服务端跑」的粒度从页面级细化到组件级，代价是边界变多。Next.js 16 把缓存改成显式
+opt-in（`use cache` 加 PPR），就是在还这笔账，隐式缓存叠加组件级边界后行为太难预测。Vue 侧没有
+等价物，Nuxt 的实验性 server components 是服务端渲染后不再水合，不是同一套流式协议。
+
+见：[Next.js 16](https://nextjs.org/blog/next-16)、[Server Components](https://react.dev/reference/rsc/server-components)
+

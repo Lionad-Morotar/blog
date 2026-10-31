@@ -44,3 +44,23 @@ SNAKE_CASE 的变量名（`apiSecret` ↔ `NUXT_API_SECRET`），`public` 命名
 ## 优化
 
 * [Nuxt](https://dev.to/jacobandrewsky/improving-performance-of-nuxt-with-fontaine-5dim)
+
+## Nitro
+
+#### Nitro v3 的迁移要点
+
+Nitro v3 于 2026-03-11 进入 public beta，2026-10-22 发布 RC，API 已稳定。包名从 `nitropack`
+改为 `nitro`，导入面收敛到 `nitro/*`；HTTP 层升级到 H3 v2，完全重写到 web 标准（`Request`、
+`Response`、`Headers`、`URL`），`eventHandler` 改成 `defineHandler`，`createError` 改成
+`HTTPError`，`event.req` 改用原生 headers 与 body API。
+
+构建侧把前端那套搬到后端：路由在构建期编译，没有运行时 router，最小 server bundle 小于 10kB，
+直接依赖从 338 降到 6，安装体积小约 15 倍。Vite 成为一等公民，Vite 配置里加 `nitro()` 就有
+API 路由与 SSR，一次 `vite build` 出前后端合一的 `.output/`。此外内置 storage、cache、database
+三个可选原语，提供 runtime mode（`nitro serve` 跳过构建直接起生产服务，实验性）与零配置 Vitest。
+
+平台预设重整：`cloudflare_durable` 并入 `cloudflare_module`，`deno_deploy` 改成 `deno_server`，
+`platform_sh` 改成 `upsun`；Node 最低 22.22。Nuxt 5 将内置 Nitro v3 与 H3 v2，Nuxt 4.6 的
+`nuxt/server` 就是为这段迁移铺路，服务端代码对着它写可在 Nitro v2 与 v3 下通用。
+
+见：[Nitro v3 Release Candidate](https://nitro.build/blog/v3-rc)
