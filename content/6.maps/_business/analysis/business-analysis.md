@@ -4,6 +4,10 @@ description: 商业分析是指通过拆解问题、分析需求、设计解决�
 original_path: content/6.maps/_business/business-analysis.md
 ---
 
+## 主题
+
+* [AI 订阅代充](/maps/_business/analysis/ai-subscription-resale)：原号代充的六层履约链、Session 凭证风险与地区差价利润结构
+
 ## 模型
 
 #### 什么是非共识机会？
