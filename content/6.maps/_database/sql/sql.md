@@ -12,3 +12,4 @@ description: SQL（Structured Query Language，结构化查询语言）是一种
 * [数据删除策略](./data-deletion) - 软删除与硬删除的取舍依据、常见陷阱与归档清理
 * [视图](./views) - 存起来的查询：定义不存数据、结果随底表而活、与底表的依赖关系
 * [行级安全](./row-level-security) - GRANT 之下的第二层授权：默认拒绝、所有者旁路、多租户事务级上下文注入与竞态边界
+* [主子表](./header-detail) - 表头-明细四层失效模式：聚合判据、外键索引、快照、行序与丢更新
