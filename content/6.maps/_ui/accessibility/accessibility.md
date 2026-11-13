@@ -88,6 +88,30 @@ WAI-ARIA 规范推荐在对话框（dialog/modal）打开时将焦点置于第�
 
 见：[Quick Tip: Dialog Focus - Tarnoff](https://tarnoff.info/2026/03/10/quick-tip-dialog-focus/)
 
+## 键盘操作
+
+#### 链接被当按钮用时，只有 Enter 是白送的
+
+`<a>` 没有 `href` 时既不进 Tab 序列，也不响应 Enter，浏览器把它当普通行内元素处理。给这样的元素挂
+`role="button"` 只改变读屏器的播报，不会带来任何行为：按钮语义要求 Enter 与 Space 都能激活，而链接原生只认
+Enter，Space 得自己挂键盘事件补上，焦点则由 `tabindex="0"` 手工塞回 Tab 序列。
+
+组件库的链接组件常在缺省无 `href` 的形态下被当按钮用，补丁因此落在每个实例上：`role="button"`、`tabindex="0"`、
+`@keydown.enter`、`@keydown.space` 四件套。这类补丁只管能否激活，不管状态：`el-link` 的 `disabled` 只是把
+`href` 摘掉、在 `click` 事件里拦一道，既不会设 `aria-disabled`，也不会撤掉手工加上的 tabindex。能换成真正的
+`<button>` 就别打补丁，换不掉时把禁用态一起补齐。
+
+见：[ARIA: button role - MDN](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/button_role)
+
+#### 键盘激活要挡掉长按产生的重复事件
+
+按住 Enter 或 Space 不放时，浏览器以系统键盘重复速率持续派发 `keydown`，每个事件的 `repeat` 都是 `true`。
+把键盘分支写成合成一次 click 时，长按就会连续合成多次点击，激活动作若打开新窗口或提交请求，按住一次 Space
+能开出好几份。`.prevent` 只拦默认行为（Space 滚动页面），拦不住重复派发。工程上在键盘处理器开头判
+`$event.repeat` 提前返回，只在首次按下时激活，节奏与鼠标点击对齐。
+
+见：[KeyboardEvent.repeat - MDN](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/repeat)
+
 ## 自动滚动内容的可访问性问题
 
 **自动滚动内容**（如跑马灯、轮播图自动播放）对多类用户群体构成障碍，
