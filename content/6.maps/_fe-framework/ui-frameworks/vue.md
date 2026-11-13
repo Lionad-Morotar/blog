@@ -229,6 +229,19 @@ This will also result in a TS error if `"strict": true` or `"noImplicitAny": tru
 
 因为 noImplicitAny 需要打开，不然没法推断 options api 函数中 this 的类型，所以在组件中，接受事件的函数面对 Event 参数必须显式指定类型，不然就会报错。
 
+#### 模板表达式里的 as 断言只服务类型检查
+
+`<script setup lang="ts">` 下模板表达式同样过类型检查，所以模板里可以直接写 `as`。这类断言的来源通常是事件对象：
+`Event.currentTarget` 的静态类型是 `EventTarget | null`，而 `click()` 属于 `HTMLElement`，不断言成 `HTMLElement`
+就过不了 `vue-tsc`。
+
+断言只在类型层生效，运行时什么都不变：它把「这个事件的接收者确实是某个 HTMLElement」写成假设，而假设成立与否由
+组件实现决定（`el-link` 的根节点是 `<a>` 时才成立）。组件换了渲染根、或同样的写法被拷到别的元素上，断言不会报错。
+工程上把激活逻辑收进方法、让方法接收 `$event` 再在脚本里处理，模板保留一行调用：类型细节收敛在脚本里，模板不承担
+断言。
+
+见：[Using Vue with TypeScript - Vue.js](https://vuejs.org/guide/typescript/overview.html)
+
 ## Source
 
 * [Vue2 Source](/source-code/_js/vue2-source)
