@@ -12,6 +12,7 @@ description: DevOps 是一种开发理论，它致力于将大量自动化操作
 * [容器](/maps/_devops/container/docker) - Docker 容器技术
 * [BuildKit](/maps/_devops/container/buildkit) - Docker 下一代构建引擎与高级构建语义
 * [Dev Container](/maps/_devops/container/devcontainer) - 容器化开发环境速通与前端陷阱
+* [Kiri](/maps/_devops/container/kiri) - 轻量容器运行时与 Docker Desktop 替代品
 * [日志](/maps/_devops/logging/rotatelogs) - 日志轮转与管理
 
 ## 概述
