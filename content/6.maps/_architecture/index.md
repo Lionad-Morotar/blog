@@ -15,6 +15,7 @@ description: 顶层架构设计、企业架构、TOGAF 等
 * [康威定律与微服务拆分](./conways-law) - 沟通复印机制与四法则、三种错拆与交付单元正解、变化轴与粒度两数判据、切前三问与三条规矩、Bezos API Mandate 组织级接口化、Spotify Model 名义图陷阱
 * [六边形与洋葱架构](./hexagonal-onion-architecture) - 依赖倒置端口收核心、双几何画法、可测性利息与假整洁自检、内外不对称本体、洋葱环名谱系、CI 架构守门、mock 所有权
 * [微服务](./microservices) - 组织扩展标的与 monolith first、数据所有权分水岭、Saga 隔离反制、可用性乘法与重试风暴、Outbox 至少一次、共享库分布式单体、sidecar-less 网格
+* [电商系统设计](./ecommerce-system-design) - 外部事件驱动的最终一致状态机本质、六层切分依据、自建与外购分界、库存三态与少卖
 
 #### 什么是架构思维？
 
