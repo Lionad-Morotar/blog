@@ -16,6 +16,7 @@ description: 顶层架构设计、企业架构、TOGAF 等
 * [六边形与洋葱架构](./hexagonal-onion-architecture) - 依赖倒置端口收核心、双几何画法、可测性利息与假整洁自检、内外不对称本体、洋葱环名谱系、CI 架构守门、mock 所有权
 * [微服务](./microservices) - 组织扩展标的与 monolith first、数据所有权分水岭、Saga 隔离反制、可用性乘法与重试风暴、Outbox 至少一次、共享库分布式单体、sidecar-less 网格
 * [电商系统设计](./ecommerce-system-design) - 外部事件驱动的最终一致状态机本质、六层切分依据、自建与外购分界、库存三态与少卖
+* [积分商城系统设计](./loyalty-points-system) - 积分负债本质与四类数据同事务、税会三条线、退款撞过期批次、兑换率量级与出清阀门
 
 #### 什么是架构思维？
 
