@@ -11,6 +11,7 @@ original_path: content/6.maps/_computer/network.md
 * [RESTful](/maps/_computer/network/restful) - REST 架构风格的实用主义落地与成熟度模型
 * [WebSocket](/maps/_computer/network/websocket) - WebSocket 的协议迁移现实与实时通道的优化落点
 * [undici](/maps/_computer/network/undici) - Node 官方 HTTP 客户端的 h2 演进与 pipelining 配置陷阱
+* [Content-Disposition](/maps/_computer/network/content-disposition) - HTTP 下载响应头：处置语义、filename* 编码与跨域可见性
 
 ## 网络模型
 
