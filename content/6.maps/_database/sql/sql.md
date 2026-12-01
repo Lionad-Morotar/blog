@@ -15,3 +15,4 @@ description: SQL（Structured Query Language，结构化查询语言）是一种
 * [主子表](./header-detail) - 表头-明细四层失效模式：聚合判据、外键索引、快照、行序与丢更新
 * [连接池](./connection-pool) - 并发闸门定位、容量按实例数相乘、默认值陷阱、具名预备语句与事务模式池化冲突
 * [数据库基础](./database-fundamentals) - 四层归因框架、执行计划与统计信息、隔离级别边界、标准落地节奏
+* [数据库迁移](./migration) - 回滚方向与账本口径：只追加、向前回滚、Down 段为何不可依赖

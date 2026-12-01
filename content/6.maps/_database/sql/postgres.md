@@ -62,3 +62,35 @@ advisory lock 只接受整数，文本键需经 hashtext() 哈希成 int4。用�
 bigint 双键」的可接受取舍。
 
 见：[PostgreSQL: Advisory Locks](https://www.postgresql.org/docs/current/explicit-locking.html)
+
+## Schema 与命名空间
+
+#### 用 SET SCHEMA 搬表只改目录，不重写数据
+
+`ALTER TABLE ... SET SCHEMA` 把表挪进另一个命名空间，改的只是系统目录里那行记录指向的 schema：
+表的 OID 与物理文件号（relfilenode）都不变，数据页不重写、索引不重建，外键也不用重发——
+外键记的是两端对象的 OID，约束定义由目录按 OID 现拼，搬完 `pg_get_constraintdef` 自动输出带新
+schema 的名字。代价是搬迁期间对表持 ACCESS EXCLUSIVE 锁（PG 16 实测），但它只改目录，
+单事务里搬几十张表仍是秒级，适合把平铺在 public 的表一次性拆进按域划分的 schema。
+
+见：[PostgreSQL: ALTER TABLE](https://www.postgresql.org/docs/current/sql-altertable.html)
+
+#### search_path 决定未限定名的解析，数据库级设置只对新会话生效
+
+SQL 里写不带 schema 的表名时，PG 按会话的 `search_path` 列表依次查找，命中即用；写成
+`schema.table` 的已限定名不受它影响。把 `ALTER DATABASE ... SET search_path` 设成「旧 schema 在前、
+各新 schema 在后」，应用连接池、GUI 客户端与临时脚本都不必改一个字。两个边界值得记：
+它是会话级参数，设置时已建立的连接不会跟着变，必须重启连接池；按库恢复时
+`pg_dump --schema-only` 不带 `--create` 不会导出这条数据库级设置（带 `--create` 或 `pg_dumpall`
+才会），重放出来的新库仍是默认值。
+
+见：[PostgreSQL: ALTER DATABASE](https://www.postgresql.org/docs/current/sql-alterdatabase.html)
+
+#### schema 是命名空间，不构成权限边界
+
+PG 的权限按角色授予，schema 只是被授权的对象；同一角色拥有全部 schema 时，拆分不产生任何隔离。
+要让 schema 成为边界，前提是消费方先拆成多角色、多连接（读面、分析面、各域服务各一条），
+可业务查询天然跨域 join，一次列表就要连几个域的表，单角色必须进得去所有域。所以按域拆 schema
+的正当收益是组织方式与名字解析边界，权限隔离得另做一套角色映射，不能指望它顺带完成。
+
+见：[PostgreSQL: Schemas](https://www.postgresql.org/docs/current/ddl-schemas.html)
