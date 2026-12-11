@@ -129,7 +129,7 @@ deploy:
     - sams
   before_script:
     ## Using SSH keys with GitLab CI/CD
-    ## https://docs.gitlab.com/ee/ci/ssh_keys/README.html
+    ## https://docs.gitlab.com/ci/jobs/ssh_keys/
     - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client -y )'
     - eval $(ssh-agent -s)
     - echo "$SSH_PRIVATE_KEY" | tr -d '\r' | ssh-add -
