@@ -10,3 +10,4 @@ Testing methodologies and practices. TCR as a disciplined approach to test-drive
 ## 方法
 
 * [TCR](/maps/_test/methods/tcr/tcr) - Test && Commit || Revert
+* [单仓测试](/maps/_test/methods/monorepo-testing/monorepo-testing) - 绿票可信度分层、缓存与影响面、结构约束与验证
