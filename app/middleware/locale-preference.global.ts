@@ -1,3 +1,4 @@
+import { withoutTrailingSlash } from 'ufo'
 import { getLocaleFromPath, stripEnPrefix, withLocalePath } from '~/utils/locale'
 
 // 根据路径确定 collection
@@ -19,8 +20,9 @@ export default defineNuxtRouteMiddleware(async (to) => {
   // Skip internal Nuxt routes and API routes
   if (to.path.startsWith('/_') || to.path.startsWith('/api/')) return
 
-  const currentLocale = getLocaleFromPath(to.path)
-  const basePath = stripEnPrefix(to.path)
+  const normalizedPath = withoutTrailingSlash(to.path) || '/'
+  const currentLocale = getLocaleFromPath(normalizedPath)
+  const basePath = stripEnPrefix(normalizedPath)
   const enPath = withLocalePath('en', basePath)
 
   // Use state to share server query result with client

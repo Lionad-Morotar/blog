@@ -210,7 +210,7 @@ const assets: Record<string, {
             </div>
             <div class="description">
               前端偏甜工程师 | 兴趣泛滥 | 逃离地球 | <del><a
-                href="/flows/long-night-dream.html"
+                href="/flows/long-night-dream/"
                 style="color: inherit"
               >午夜吉他恶魔</a></del>
             </div>
@@ -219,7 +219,7 @@ const assets: Record<string, {
             <div class="into-article">
               <a
                 id="into-article"
-                href="/articles"
+                href="/articles/"
               >进入博客</a>
             </div>
           </div>

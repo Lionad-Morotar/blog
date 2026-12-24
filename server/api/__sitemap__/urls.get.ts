@@ -12,7 +12,8 @@ const COLLECTIONS = [
   'sourceCode',
   'hire',
   'links',
-  'external'
+  'external',
+  'achieved'
 ] as const
 
 type CollectionName = typeof COLLECTIONS[number]
@@ -23,7 +24,14 @@ export default defineSitemapEventHandler(async (event) => {
   for (const name of COLLECTIONS) {
     const pages = await queryCollection(event, name as CollectionName).all()
     for (const page of pages) {
-      if (!page.path || page.draft || page.path.endsWith('.navigation')) {
+      const stem = page.stem || ''
+      if (
+        !page.path
+        || page.draft
+        || page.path.endsWith('.navigation')
+        || stem.split('/').pop() === '.navigation'
+        || page.path === '/achieved'
+      ) {
         continue
       }
       urls.push(asSitemapUrl({

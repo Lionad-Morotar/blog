@@ -106,12 +106,12 @@ export default defineContentConfig({
       schema: articleSchema
     }),
 
-    // 书籍/Books
+    // 书籍/Books（保留 _isbn-* 读书笔记页面，侧栏仍由 app.vue 过滤 /_ 路径）
     books: defineCollection({
       type: 'page',
       source: {
         include: '4.books/**',
-        exclude: excludesWithUnderscore
+        exclude: commonExcludes
       },
       schema: baseSchema
     }),
@@ -126,12 +126,15 @@ export default defineContentConfig({
       schema: baseSchema
     }),
 
-    // 知识地图/Maps
+    // 知识地图/Maps（排除仅给本地技能看的内部档案 Agents.md）
     maps: defineCollection({
       type: 'page',
       source: {
         include: '6.maps/**',
-        exclude: commonExcludes
+        exclude: [
+          ...commonExcludes,
+          '6.maps/Agents.md'
+        ]
       },
       schema: baseSchema
     }),
@@ -190,12 +193,12 @@ export default defineContentConfig({
       schema: articleSchema
     }),
 
-    // 归档内容（已发布但大概不再维护）
+    // 归档内容（已发布但大概不再维护；不可套用 excludesWithUnderscore，否则自身被清空）
     achieved: defineCollection({
       type: 'page',
       source: {
         include: '_achieved/**',
-        exclude: excludesWithUnderscore
+        exclude: commonExcludes
       },
       schema: baseSchema
     }),
@@ -217,8 +220,6 @@ export default defineContentConfig({
           '9.hire/**',
           '10.links/**',
           '_achieved/**',
-          '_books/**',
-          '_paint/**',
           'todo/**',
           'en/**'
         ]

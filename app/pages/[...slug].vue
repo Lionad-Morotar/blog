@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { withoutTrailingSlash } from 'ufo'
+import { withoutTrailingSlash, withTrailingSlash } from 'ufo'
 import { resolveCoverImage, type ParsedContentLike } from '#shared/utils/feed-cover'
 import { getLocaleFromPath, stripEnPrefix, withLocalePath, type PreferredLocale } from '~/utils/locale'
 
@@ -48,14 +48,15 @@ const route = useRoute()
 const { toc, seo } = useAppConfig()
 const preferredLocale = usePreferredLocale()
 
-const currentLocale = computed(() => getLocaleFromPath(route.path))
-const basePath = computed(() => stripEnPrefix(route.path))
+const normalizedPath = computed(() => withoutTrailingSlash(route.path) || '/')
+const currentLocale = computed(() => getLocaleFromPath(normalizedPath.value))
+const basePath = computed(() => stripEnPrefix(normalizedPath.value))
 const enPath = computed(() => withLocalePath('en', basePath.value))
 
-const collection = computed(() => getCollectionFromPath(route.path))
-const { data: page } = await useAsyncData(route.path, () => queryCollection(collection.value).path(route.path).first())
+const collection = computed(() => getCollectionFromPath(normalizedPath.value))
+const { data: page } = await useAsyncData(normalizedPath.value, () => queryCollection(collection.value).path(normalizedPath.value).first())
 const typedPage = computed(() => page.value as typeof page.value & { body?: { toc?: { links?: any[] } } })
-if (!page.value) {
+if (!page.value || normalizedPath.value.endsWith('/.navigation')) {
   throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
 }
 
@@ -90,12 +91,17 @@ async function setPreferredLocale(locale: PreferredLocale) {
   await navigateTo({ path: basePath.value, query: route.query, hash: route.hash })
 }
 
-const surroundCollection = computed(() => getCollectionFromPath(route.path))
-const { data: surround } = await useAsyncData(`${route.path}-surround`, () =>
-  queryCollectionItemSurroundings(surroundCollection.value, withoutTrailingSlash(route.path), {
+const surroundCollection = computed(() => getCollectionFromPath(normalizedPath.value))
+const { data: rawSurround } = await useAsyncData(`surround:${normalizedPath.value}`, () =>
+  queryCollectionItemSurroundings(surroundCollection.value, normalizedPath.value, {
     fields: ['title', 'description', 'path']
   })
 )
+const surround = computed(() => rawSurround.value?.map(item => (
+  item?.path && !withoutTrailingSlash(item.path).endsWith('/.navigation')
+    ? { ...item, path: withTrailingSlash(item.path) }
+    : null
+)))
 
 const baseUrl = 'https://lionad.art'
 const { public: publicConfig } = useRuntimeConfig()
@@ -154,7 +160,54 @@ useHead(computed(() => {
     )
   }
 
-  return { link: links }
+  const canonicalPageUrl = `${baseUrl}${withTrailingSlash(normalizedPath.value)}`
+  const stem = page.value?.stem || ''
+  const isListIndex = stem.endsWith('/0.index') || stem.endsWith('/index')
+  const isPost = ['articles', 'flows', 'external', 'achieved'].includes(collection.value) && !isListIndex
+  const toIsoDate = (value: unknown): string | undefined => {
+    if (!value) return undefined
+    const parsed = new Date(value as string | number | Date)
+    return Number.isNaN(parsed.getTime()) ? undefined : parsed.toISOString()
+  }
+  const publishedIso = toIsoDate(page.value?.createdAt || page.value?.created || page.value?.date)
+  const modifiedIso = toIsoDate(page.value?.updatedAt || page.value?.modified)
+  const structuredData: Record<string, unknown>[] = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': seo?.siteName || 'Lionad\'s Blog', 'item': `${baseUrl}/` },
+        { '@type': 'ListItem', 'position': 2, 'name': page.value?.title || route.path, 'item': canonicalPageUrl }
+      ]
+    }
+  ]
+
+  if (isPost) {
+    structuredData.push({
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      'headline': page.value?.title,
+      'description': page.value?.description,
+      'url': canonicalPageUrl,
+      'mainEntityOfPage': canonicalPageUrl,
+      ...(cover?.url ? { image: [cover.url] } : {}),
+      'author': {
+        '@type': 'Person',
+        'name': page.value?.author || 'Lionad',
+        'url': `${baseUrl}/`
+      },
+      ...(publishedIso ? { datePublished: publishedIso } : {}),
+      ...(modifiedIso ? { dateModified: modifiedIso } : {})
+    })
+  }
+
+  return {
+    link: links,
+    script: structuredData.map(item => ({
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify(item).replace(/</g, '\\u003c')
+    }))
+  }
 }))
 
 // console.log('[info] Page:', page.value.title, page.value)
@@ -166,7 +219,7 @@ useHead(computed(() => {
 //   description: page.value.description
 // })
 
-const { data: headline } = await useAsyncData(`headline:${route.path}`, () => getPageHeadline(route.path))
+const { data: headline } = await useAsyncData(`headline:${normalizedPath.value}`, () => getPageHeadline(normalizedPath.value))
 
 const links = computed(() => [(toc?.bottom as any)?.edit && {
   icon: 'i-heroicons-pencil-square',

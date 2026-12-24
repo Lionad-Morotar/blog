@@ -1,6 +1,12 @@
-import { existsSync, readdirSync } from 'node:fs'
-import { join, relative } from 'node:path'
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { dirname, join, relative } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import {
+  buildRedirectHtml,
+  LEGACY_REDIRECTS,
+  resolveRedirectFilePath,
+  resolveTargetHtmlPath
+} from './shared/seo/legacy-redirects'
 
 const baseUrl = 'https://lionad.art'
 
@@ -24,7 +30,7 @@ function listExternalPostRoutes(): string[] {
       }
       else if (entry.name.endsWith('.md')) {
         const slug = relative(rootDir, fullPath).replace(/\\/g, '/').replace(/\.md$/, '')
-        routes.push(`/external/${slug}`)
+        routes.push(`/external/${slug}/`)
       }
     }
   }
@@ -78,7 +84,8 @@ export default defineNuxtConfig({
   },
 
   site: {
-    url: baseUrl
+    url: baseUrl,
+    trailingSlash: true
   },
 
   /**
@@ -186,13 +193,13 @@ export default defineNuxtConfig({
       failOnError: false,
       routes: [
         '/',
-        '/flows',
-        '/articles',
-        '/en/articles',
-        '/tools',
-        '/music',
-        '/books',
-        '/links',
+        '/flows/',
+        '/articles/',
+        '/en/articles/',
+        '/tools/',
+        '/music/',
+        '/books/',
+        '/links/',
         '/sitemap.xml',
         ...listExternalPostRoutes()
       ]
@@ -236,6 +243,43 @@ export default defineNuxtConfig({
       )
 
       globals.forEach(c => (c.global = true))
+    },
+    'nitro:init'(nitro) {
+      nitro.hooks.hook('prerender:done', () => {
+        const publicDir = nitro.options.output.publicDir
+        const missing: string[] = []
+        for (const [fromPath, targetPath] of Object.entries(LEGACY_REDIRECTS)) {
+          const targetFile = join(publicDir, resolveTargetHtmlPath(targetPath))
+          if (!existsSync(targetFile)) {
+            missing.push(`${fromPath} -> ${targetPath}`)
+            continue
+          }
+          const outFile = join(publicDir, resolveRedirectFilePath(fromPath))
+          mkdirSync(dirname(outFile), { recursive: true })
+          writeFileSync(outFile, buildRedirectHtml(targetPath, baseUrl), 'utf8')
+        }
+        if (missing.length > 0) {
+          throw new Error(`Legacy redirect targets missing from prerender output:\n${missing.join('\n')}`)
+        }
+
+        const sitemapPath = join(publicDir, 'sitemap.xml')
+        if (existsSync(sitemapPath)) {
+          const sitemapXml = readFileSync(sitemapPath, 'utf8')
+          const missingSitemap: string[] = []
+          for (const match of sitemapXml.matchAll(/<loc>(.*?)<\/loc>/g)) {
+            const loc = match[1]
+            if (!loc) continue
+            const pathname = new URL(loc).pathname
+            const targetFile = join(publicDir, resolveTargetHtmlPath(pathname))
+            if (!existsSync(targetFile)) {
+              missingSitemap.push(loc)
+            }
+          }
+          if (missingSitemap.length > 0) {
+            throw new Error(`Sitemap entries missing from prerender output:\n${missingSitemap.join('\n')}`)
+          }
+        }
+      })
     }
   },
 
@@ -327,35 +371,35 @@ export default defineNuxtConfig({
         title: '文章',
         description: '技术博客文章与随笔',
         links: [
-          { title: '全部文章', description: '所有博客文章列表', href: '/articles' }
+          { title: '全部文章', description: '所有博客文章列表', href: '/articles/' }
         ]
       },
       {
         title: 'Flow',
         description: '流程笔记与方法论',
         links: [
-          { title: 'Flows', description: '所有流程笔记', href: '/flows' }
+          { title: 'Flows', description: '所有流程笔记', href: '/flows/' }
         ]
       },
       {
         title: '知识地图',
         description: '结构化知识笔记',
         links: [
-          { title: '知识地图', description: '知识地图总览', href: '/maps' }
+          { title: '知识地图', description: '知识地图总览', href: '/maps/' }
         ]
       },
       {
         title: '工具',
         description: '开发工具与配置分享',
         links: [
-          { title: '工具箱', description: '常用工具与配置', href: '/tools' }
+          { title: '工具箱', description: '常用工具与配置', href: '/tools/' }
         ]
       },
       {
         title: '源码分析',
         description: '开源项目源码阅读笔记',
         links: [
-          { title: '源码阅读', description: '源码分析笔记', href: '/source-code' }
+          { title: '源码阅读', description: '源码分析笔记', href: '/source-code/' }
         ]
       }
     ],
@@ -417,7 +461,6 @@ export default defineNuxtConfig({
       '/preview/**',
       '/raw/**',
       '/maps/**',
-      '/achieved/**',
       '/todo/**',
       '/_books/**',
       '/_paint/**'
