@@ -329,6 +329,8 @@ export default defineNuxtConfig({
   },
 
   gtag: {
+    // 仅在正式域名初始化 GA4，避免本地 dev/preview 污染统计数据
+    initMode: 'manual',
     // cspell:disable-next-line
     id: 'G-P6HBJNW6QT'
   },

@@ -22,7 +22,14 @@ export const LEGACY_REDIRECTS: Record<string, string> = {
   '/flows/_fourty-two/mature-child': '/flows/_forty-two/mature-child/',
   '/flows/_fourty-two/dark-room': '/flows/_forty-two/dark-room/',
   '/flows/_fourty-two/as-human': '/flows/_forty-two/as-human/',
-  '/flows/_fourty-two/black-sun': '/flows/_forty-two/black-sun/'
+  '/flows/_fourty-two/black-sun': '/flows/_forty-two/black-sun/',
+  // 旧 /maps/* 目录迁移
+  '/maps/_database/redis': '/maps/_database/nosql/redis/',
+  '/maps/_software/design-patterns': '/maps/_software/design-patterns/design-patterns/',
+  '/maps/_computer/segments/http-response-example': '/maps/_computer/network/segments/http-response-example/',
+  '/maps/_ai/optimization': '/maps/_ai/models/optimization/',
+  '/maps/_web/crawler': '/maps/_web/crawler/crawler/',
+  '/maps/_programming/debug': '/maps/_programming/debugging/debugging/'
 }
 
 /**
