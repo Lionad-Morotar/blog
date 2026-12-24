@@ -48,14 +48,15 @@ const route = useRoute()
 const { toc, seo } = useAppConfig()
 const preferredLocale = usePreferredLocale()
 
-const currentLocale = computed(() => getLocaleFromPath(route.path))
-const basePath = computed(() => stripEnPrefix(route.path))
+const normalizedPath = computed(() => withoutTrailingSlash(route.path) || '/')
+const currentLocale = computed(() => getLocaleFromPath(normalizedPath.value))
+const basePath = computed(() => stripEnPrefix(normalizedPath.value))
 const enPath = computed(() => withLocalePath('en', basePath.value))
 
-const collection = computed(() => getCollectionFromPath(route.path))
-const { data: page } = await useAsyncData(route.path, () => queryCollection(collection.value).path(route.path).first())
+const collection = computed(() => getCollectionFromPath(normalizedPath.value))
+const { data: page } = await useAsyncData(normalizedPath.value, () => queryCollection(collection.value).path(normalizedPath.value).first())
 const typedPage = computed(() => page.value as typeof page.value & { body?: { toc?: { links?: any[] } } })
-if (!page.value || withoutTrailingSlash(route.path).endsWith('/.navigation')) {
+if (!page.value || normalizedPath.value.endsWith('/.navigation')) {
   throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
 }
 
@@ -90,9 +91,9 @@ async function setPreferredLocale(locale: PreferredLocale) {
   await navigateTo({ path: basePath.value, query: route.query, hash: route.hash })
 }
 
-const surroundCollection = computed(() => getCollectionFromPath(route.path))
-const { data: rawSurround } = await useAsyncData(`surround:${route.path}`, () =>
-  queryCollectionItemSurroundings(surroundCollection.value, withoutTrailingSlash(route.path), {
+const surroundCollection = computed(() => getCollectionFromPath(normalizedPath.value))
+const { data: rawSurround } = await useAsyncData(`surround:${normalizedPath.value}`, () =>
+  queryCollectionItemSurroundings(surroundCollection.value, normalizedPath.value, {
     fields: ['title', 'description', 'path']
   })
 )
@@ -159,8 +160,10 @@ useHead(computed(() => {
     )
   }
 
-  const canonicalPageUrl = `${baseUrl}${withTrailingSlash(route.path)}`
-  const isPost = ['articles', 'flows', 'external', 'achieved'].includes(collection.value)
+  const canonicalPageUrl = `${baseUrl}${withTrailingSlash(normalizedPath.value)}`
+  const stem = page.value?.stem || ''
+  const isListIndex = stem.endsWith('/0.index') || stem.endsWith('/index')
+  const isPost = ['articles', 'flows', 'external', 'achieved'].includes(collection.value) && !isListIndex
   const toIsoDate = (value: unknown): string | undefined => {
     if (!value) return undefined
     const parsed = new Date(value as string | number | Date)
@@ -216,7 +219,7 @@ useHead(computed(() => {
 //   description: page.value.description
 // })
 
-const { data: headline } = await useAsyncData(`headline:${route.path}`, () => getPageHeadline(route.path))
+const { data: headline } = await useAsyncData(`headline:${normalizedPath.value}`, () => getPageHeadline(normalizedPath.value))
 
 const links = computed(() => [(toc?.bottom as any)?.edit && {
   icon: 'i-heroicons-pencil-square',

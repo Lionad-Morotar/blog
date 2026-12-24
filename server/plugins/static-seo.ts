@@ -14,6 +14,6 @@ export default defineNitroPlugin((nitroApp) => {
     const match = response.body.match(MD_ALTERNATE_RE)
     const mdHref = match?.[1]
     if (!mdHref || !mdHref.startsWith('/')) return
-    appendResponseHeader(event, 'x-nitro-prerender', encodeURI(mdHref))
+    appendResponseHeader(event, 'x-nitro-prerender', encodeURI(mdHref).replace(/,/g, '%2C'))
   })
 })

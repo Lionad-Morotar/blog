@@ -103,20 +103,14 @@ export default defineEventHandler(async (event) => {
   const pathname = getRequestURL(event).pathname
 
   // 跳过 API、内部路由、静态 feeds 与 LLMs 索引本身
+  const internalPrefixes = ['/api/', '/_nuxt/', '/_ipx/', '/_fonts/', '/_icon/', '/_nitro/', '/_payload', '/__', '/raw/', '/feed']
   if (
-    pathname.startsWith('/api/')
-    || pathname.startsWith('/_nuxt/')
-    || pathname.startsWith('/_ipx/')
-    || pathname.startsWith('/_fonts/')
-    || pathname.startsWith('/_icon/')
-    || pathname.startsWith('/_payload')
-    || pathname.startsWith('/__')
-    || pathname.startsWith('/raw/')
+    internalPrefixes.some(prefix => pathname.startsWith(prefix))
+    || pathname === '/_nitro'
     || pathname === '/robots.txt'
     || pathname === '/sitemap.xml'
     || pathname === '/llms.txt'
     || pathname === '/llms-full.txt'
-    || pathname.startsWith('/feed')
   ) {
     return
   }
@@ -125,6 +119,12 @@ export default defineEventHandler(async (event) => {
   // 这类请求的 Accept 通常只带 */* 通配，会在显式类型的平分判定中被误判成想要
   // Markdown，进而被转发到只服务内容页的 /raw 路由，产生无意义的 404。
   if (/\.(json|xml|html?|txt|ico|svg|css|m?js|map|png|jpe?g|gif|webp|avif|woff2?|ttf|otf|webmanifest|pdf|zip|mp4|webm|mp3|wav)$/i.test(pathname)) {
+    return
+  }
+
+  // 首页来自 YAML recommends 集合（无 markdown body），仅在显式请求 text/markdown 时走协商，避免 Accept: */* 触发 /raw/.md 500
+  if (pathname === '/' && !/text\/markdown/i.test(getRequestHeader(event, 'accept') || '')) {
+    setHeader(event, 'Vary', 'Accept')
     return
   }
 
@@ -149,7 +149,7 @@ export default defineEventHandler(async (event) => {
   }
 
   // 构造 /raw 路径，复用 Nuxt Content 的 markdown 序列化
-  const mdPath = pathname.endsWith('.md') ? pathname : `${pathname}.md`
+  const mdPath = pathname.endsWith('.md') ? pathname : getMarkdownUrl(pathname)
   const rawPath = `/raw${mdPath}`
 
   try {
