@@ -133,7 +133,7 @@ export default defineContentConfig({
         include: '6.maps/**',
         exclude: [
           ...commonExcludes,
-          'Agents.md'
+          '6.maps/Agents.md'
         ]
       },
       schema: baseSchema

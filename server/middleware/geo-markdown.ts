@@ -105,7 +105,11 @@ export default defineEventHandler(async (event) => {
   // 跳过 API、内部路由、静态 feeds 与 LLMs 索引本身
   if (
     pathname.startsWith('/api/')
-    || pathname.startsWith('/_')
+    || pathname.startsWith('/_nuxt/')
+    || pathname.startsWith('/_ipx/')
+    || pathname.startsWith('/_fonts/')
+    || pathname.startsWith('/_icon/')
+    || pathname.startsWith('/_payload')
     || pathname.startsWith('/__')
     || pathname.startsWith('/raw/')
     || pathname === '/robots.txt'

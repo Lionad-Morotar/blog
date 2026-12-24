@@ -1,6 +1,12 @@
-import { existsSync, readdirSync } from 'node:fs'
-import { join, relative } from 'node:path'
+import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs'
+import { dirname, join, relative } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import {
+  buildRedirectHtml,
+  LEGACY_REDIRECTS,
+  resolveRedirectFilePath,
+  resolveTargetHtmlPath
+} from './shared/seo/legacy-redirects'
 
 const baseUrl = 'https://lionad.art'
 
@@ -237,6 +243,25 @@ export default defineNuxtConfig({
       )
 
       globals.forEach(c => (c.global = true))
+    },
+    'nitro:init'(nitro) {
+      nitro.hooks.hook('prerender:done', () => {
+        const publicDir = nitro.options.output.publicDir
+        const missing: string[] = []
+        for (const [fromPath, targetPath] of Object.entries(LEGACY_REDIRECTS)) {
+          const targetFile = join(publicDir, resolveTargetHtmlPath(targetPath))
+          if (!existsSync(targetFile)) {
+            missing.push(`${fromPath} -> ${targetPath}`)
+            continue
+          }
+          const outFile = join(publicDir, resolveRedirectFilePath(fromPath))
+          mkdirSync(dirname(outFile), { recursive: true })
+          writeFileSync(outFile, buildRedirectHtml(targetPath, baseUrl), 'utf8')
+        }
+        if (missing.length > 0) {
+          throw new Error(`Legacy redirect targets missing from prerender output:\n${missing.join('\n')}`)
+        }
+      })
     }
   },
 

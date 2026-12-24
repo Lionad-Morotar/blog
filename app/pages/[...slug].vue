@@ -55,7 +55,7 @@ const enPath = computed(() => withLocalePath('en', basePath.value))
 const collection = computed(() => getCollectionFromPath(route.path))
 const { data: page } = await useAsyncData(route.path, () => queryCollection(collection.value).path(route.path).first())
 const typedPage = computed(() => page.value as typeof page.value & { body?: { toc?: { links?: any[] } } })
-if (!page.value) {
+if (!page.value || withoutTrailingSlash(route.path).endsWith('/.navigation')) {
   throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
 }
 
@@ -97,7 +97,9 @@ const { data: rawSurround } = await useAsyncData(`surround:${route.path}`, () =>
   })
 )
 const surround = computed(() => rawSurround.value?.map(item => (
-  item?.path ? { ...item, path: withTrailingSlash(item.path) } : item
+  item?.path && !withoutTrailingSlash(item.path).endsWith('/.navigation')
+    ? { ...item, path: withTrailingSlash(item.path) }
+    : null
 )))
 
 const baseUrl = 'https://lionad.art'

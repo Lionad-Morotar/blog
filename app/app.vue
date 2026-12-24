@@ -66,8 +66,9 @@ const filteredNavigation = computed(() => {
       .filter((item) => {
         // 排除英文内容
         if (item?.path === '/en' || item?.path?.startsWith('/en/')) return false
-        // 排除所有 _ 开头的目录（内容可访问但不在导航显示）
+        // 排除所有 _ 开头的目录（内容可访问但不在导航显示）与 .navigation 元数据节点
         if (item?.path?.includes('/_')) return false
+        if (item?.path?.endsWith('/.navigation')) return false
         return true
       })
       .map(item => ({
