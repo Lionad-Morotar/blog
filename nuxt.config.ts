@@ -78,7 +78,8 @@ export default defineNuxtConfig({
   },
 
   site: {
-    url: baseUrl
+    url: baseUrl,
+    trailingSlash: true
   },
 
   /**
@@ -417,7 +418,6 @@ export default defineNuxtConfig({
       '/preview/**',
       '/raw/**',
       '/maps/**',
-      '/achieved/**',
       '/todo/**',
       '/_books/**',
       '/_paint/**'

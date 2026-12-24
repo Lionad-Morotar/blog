@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { withoutTrailingSlash } from 'ufo'
+import { withoutTrailingSlash, withTrailingSlash } from 'ufo'
 import { resolveCoverImage, type ParsedContentLike } from '#shared/utils/feed-cover'
 import { getLocaleFromPath, stripEnPrefix, withLocalePath, type PreferredLocale } from '~/utils/locale'
 
@@ -91,11 +91,14 @@ async function setPreferredLocale(locale: PreferredLocale) {
 }
 
 const surroundCollection = computed(() => getCollectionFromPath(route.path))
-const { data: surround } = await useAsyncData(`${route.path}-surround`, () =>
+const { data: rawSurround } = await useAsyncData(`surround:${route.path}`, () =>
   queryCollectionItemSurroundings(surroundCollection.value, withoutTrailingSlash(route.path), {
     fields: ['title', 'description', 'path']
   })
 )
+const surround = computed(() => rawSurround.value?.map(item => (
+  item?.path ? { ...item, path: withTrailingSlash(item.path) } : item
+)))
 
 const baseUrl = 'https://lionad.art'
 const { public: publicConfig } = useRuntimeConfig()
@@ -154,7 +157,52 @@ useHead(computed(() => {
     )
   }
 
-  return { link: links }
+  const canonicalPageUrl = `${baseUrl}${withTrailingSlash(route.path)}`
+  const isPost = ['articles', 'flows', 'external', 'achieved'].includes(collection.value)
+  const toIsoDate = (value: unknown): string | undefined => {
+    if (!value) return undefined
+    const parsed = new Date(value as string | number | Date)
+    return Number.isNaN(parsed.getTime()) ? undefined : parsed.toISOString()
+  }
+  const publishedIso = toIsoDate(page.value?.createdAt || page.value?.created || page.value?.date)
+  const modifiedIso = toIsoDate(page.value?.updatedAt || page.value?.modified)
+  const structuredData: Record<string, unknown>[] = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': seo?.siteName || 'Lionad\'s Blog', 'item': `${baseUrl}/` },
+        { '@type': 'ListItem', 'position': 2, 'name': page.value?.title || route.path, 'item': canonicalPageUrl }
+      ]
+    }
+  ]
+
+  if (isPost) {
+    structuredData.push({
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      'headline': page.value?.title,
+      'description': page.value?.description,
+      'url': canonicalPageUrl,
+      'mainEntityOfPage': canonicalPageUrl,
+      ...(cover?.url ? { image: [cover.url] } : {}),
+      'author': {
+        '@type': 'Person',
+        'name': page.value?.author || 'Lionad',
+        'url': `${baseUrl}/`
+      },
+      ...(publishedIso ? { datePublished: publishedIso } : {}),
+      ...(modifiedIso ? { dateModified: modifiedIso } : {})
+    })
+  }
+
+  return {
+    link: links,
+    script: structuredData.map(item => ({
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify(item).replace(/</g, '\\u003c')
+    }))
+  }
 }))
 
 // console.log('[info] Page:', page.value.title, page.value)

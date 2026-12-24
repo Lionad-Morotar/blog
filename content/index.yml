@@ -3,7 +3,7 @@ description: 'newest posts'
 recommends:
   - category: 心流
     label: '盲视'
-    to: '/flows/_forty-two/blind-sight'
+    to: '/flows/_forty-two/blind-sight/'
   - category: 技术
     label: 'AI 原生团队该凑齐哪五种人'
-    to: '/articles/boris-five-roles-in-ai-native-teams'
+    to: '/articles/boris-five-roles-in-ai-native-teams/'

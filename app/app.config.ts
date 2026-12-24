@@ -24,15 +24,15 @@ export default defineAppConfig({
     links: [
       {
         label: 'Posts',
-        to: '/articles'
+        to: '/articles/'
       },
       {
         label: 'Maps',
-        to: '/maps'
+        to: '/maps/'
       },
       {
         label: 'Links',
-        to: '/links'
+        to: '/links/'
       }
     ],
     colorMode: true

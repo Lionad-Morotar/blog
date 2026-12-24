@@ -12,7 +12,8 @@ const COLLECTIONS = [
   'sourceCode',
   'hire',
   'links',
-  'external'
+  'external',
+  'achieved'
 ] as const
 
 type CollectionName = typeof COLLECTIONS[number]

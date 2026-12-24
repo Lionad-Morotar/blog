@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { ContentNavigationItem } from '@nuxt/content'
+import { withTrailingSlash } from 'ufo'
 
 const { seo } = useAppConfig()
 const route = useRoute()
@@ -69,7 +70,11 @@ const filteredNavigation = computed(() => {
         if (item?.path?.includes('/_')) return false
         return true
       })
-      .map(item => ({ ...item, children: filter(item.children, item.path) }))
+      .map(item => ({
+        ...item,
+        path: item.path ? withTrailingSlash(item.path) : item.path,
+        children: filter(item.children, item.path)
+      }))
   }
   return filter(navigation.value)
 })
