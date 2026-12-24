@@ -28,34 +28,34 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles</loc>
+        <loc>https://lionad.art/articles/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/books</loc>
+        <loc>https://lionad.art/books/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/202502020722501.png</image:loc>
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/hire</loc>
+        <loc>https://lionad.art/hire/</loc>
         <lastmod>2025-03-10</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/links</loc>
+        <loc>https://lionad.art/links/</loc>
         <lastmod>2025-10-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/music</loc>
+        <loc>https://lionad.art/music/</loc>
         <lastmod>2024-02-16</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/tools</loc>
+        <loc>https://lionad.art/tools/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/articles/anysort-2th</loc>
+        <loc>https://lionad.art/articles/anysort-2th/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20220513170945.png</image:loc>
@@ -92,19 +92,19 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/archive</loc>
+        <loc>https://lionad.art/articles/archive/</loc>
         <lastmod>2026-02-10</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/articles/boris-five-roles-in-ai-native-teams</loc>
+        <loc>https://lionad.art/articles/boris-five-roles-in-ai-native-teams/</loc>
         <lastmod>2026-09-25</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/articles/cc-expand</loc>
+        <loc>https://lionad.art/articles/cc-expand/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/articles/crack-the-slider</loc>
+        <loc>https://lionad.art/articles/crack-the-slider/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/73ba97c7435f.gif</image:loc>
@@ -135,7 +135,7 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/css-judge-direction</loc>
+        <loc>https://lionad.art/articles/css-judge-direction/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200429/56-49.gif</image:loc>
@@ -163,7 +163,7 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/css-light-travel</loc>
+        <loc>https://lionad.art/articles/css-light-travel/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20210522171201.png</image:loc>
@@ -245,7 +245,7 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/css-poaa</loc>
+        <loc>https://lionad.art/articles/css-poaa/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200604/Aliasing.png</image:loc>
@@ -312,7 +312,7 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/design-patterns-and-js-magic-pot</loc>
+        <loc>https://lionad.art/articles/design-patterns-and-js-magic-pot/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20210511174933.png?w=40</image:loc>
@@ -328,7 +328,7 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/gen-ui-flows</loc>
+        <loc>https://lionad.art/articles/gen-ui-flows/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20260602104634638.gif</image:loc>
@@ -341,7 +341,7 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/local-translator</loc>
+        <loc>https://lionad.art/articles/local-translator/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20251222194748237.png</image:loc>
@@ -390,15 +390,15 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/mcp-node-version</loc>
+        <loc>https://lionad.art/articles/mcp-node-version/</loc>
         <lastmod>2026-06-17</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/articles/micro-templating</loc>
+        <loc>https://lionad.art/articles/micro-templating/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/articles/mini-css-parser</loc>
+        <loc>https://lionad.art/articles/mini-css-parser/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200621/20200625022018.png</image:loc>
@@ -417,11 +417,11 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/no-more-if-else</loc>
+        <loc>https://lionad.art/articles/no-more-if-else/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/articles/project-river</loc>
+        <loc>https://lionad.art/articles/project-river/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20260423104444299.png</image:loc>
@@ -443,36 +443,36 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/simple-naming-method</loc>
+        <loc>https://lionad.art/articles/simple-naming-method/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/articles/snpx-archive-lesson</loc>
+        <loc>https://lionad.art/articles/snpx-archive-lesson/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/articles/tailwind-sass-and-css-layer</loc>
+        <loc>https://lionad.art/articles/tailwind-sass-and-css-layer/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/202501061809992.png</image:loc>
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/tailwind4-with-sass</loc>
+        <loc>https://lionad.art/articles/tailwind4-with-sass/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/202503241648840.png?w=50</image:loc>
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/use-gpt-learn-complex-frontend</loc>
+        <loc>https://lionad.art/articles/use-gpt-learn-complex-frontend/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20230702125800.png</image:loc>
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/use-scrollbars</loc>
+        <loc>https://lionad.art/articles/use-scrollbars/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20230218235213.png</image:loc>
@@ -500,7 +500,7 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/articles/zindex-manager</loc>
+        <loc>https://lionad.art/articles/zindex-manager/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20220814192040.png</image:loc>
@@ -510,11 +510,35 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/flows/archive</loc>
+        <loc>https://lionad.art/books/_isbn-9787100110457/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/books/_isbn-9787522333977/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/books/_isbn-9787544265591/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/books/_isbn-9787544754781/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/books/_isbn-9787553815268/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/books/_isbn-9787572610912/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/flows/archive/</loc>
         <lastmod>2025-03-07</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/flows/books</loc>
+        <loc>https://lionad.art/flows/books/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-blog-image.obs.cn-east-3.myhuaweicloud.com/douban/s29636034.jpg</image:loc>
@@ -575,7 +599,7 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/flows/drinking-while-thinking</loc>
+        <loc>https://lionad.art/flows/drinking-while-thinking/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20210102195853.png</image:loc>
@@ -585,59 +609,59 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/flows/everything</loc>
+        <loc>https://lionad.art/flows/everything/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/flows/expression-and-loneliness</loc>
+        <loc>https://lionad.art/flows/expression-and-loneliness/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/flows/forty-two</loc>
+        <loc>https://lionad.art/flows/forty-two/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/flows/long-night-dream</loc>
+        <loc>https://lionad.art/flows/long-night-dream/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/flows/shy</loc>
+        <loc>https://lionad.art/flows/shy/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/flows/stealing-time-from-god</loc>
+        <loc>https://lionad.art/flows/stealing-time-from-god/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/music/eva</loc>
+        <loc>https://lionad.art/music/eva/</loc>
         <lastmod>2025-02-15</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/music/miracle-mountain</loc>
+        <loc>https://lionad.art/music/miracle-mountain/</loc>
         <lastmod>2025-02-15</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/music/ocean</loc>
+        <loc>https://lionad.art/music/ocean/</loc>
         <lastmod>2025-02-15</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/music/untitled</loc>
+        <loc>https://lionad.art/music/untitled/</loc>
         <lastmod>2025-02-15</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/music/wind</loc>
+        <loc>https://lionad.art/music/wind/</loc>
         <lastmod>2025-02-15</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/music/wings-you-are-the-hero</loc>
+        <loc>https://lionad.art/music/wings-you-are-the-hero/</loc>
         <lastmod>2024-07-13</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/music/wu-wei</loc>
+        <loc>https://lionad.art/music/wu-wei/</loc>
         <lastmod>2025-02-15</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/tools/anysort</loc>
+        <loc>https://lionad.art/tools/anysort/</loc>
         <lastmod>2025-03-16</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/LOGO.jpg</image:loc>
@@ -646,52 +670,52 @@
             <image:loc>https://img.shields.io/badge/Coverage-98%25-83A603.svg?prefix=$coverage$</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://img.shields.io/github/license/Lionad-Morotar/anysort</image:loc>
+            <image:loc>https://img.shields.io/github/license/Lionad-Morotar/anysort/</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/simple-usage.png</image:loc>
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/tools/blog</loc>
+        <loc>https://lionad.art/tools/blog/</loc>
         <lastmod>2026-07-20</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/d01f9a588e425831580c258dc727cde9.png</image:loc>
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/tools/cc-break-dead-loop</loc>
+        <loc>https://lionad.art/tools/cc-break-dead-loop/</loc>
         <lastmod>2026-07-29</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/tools/coconut</loc>
+        <loc>https://lionad.art/tools/coconut/</loc>
         <lastmod>2025-03-16</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/tools/crypto-inline</loc>
+        <loc>https://lionad.art/tools/crypto-inline/</loc>
         <lastmod>2025-03-16</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/tools/fontize</loc>
+        <loc>https://lionad.art/tools/fontize/</loc>
         <lastmod>2026-07-29</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20260729193748431.png</image:loc>
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/tools/git</loc>
+        <loc>https://lionad.art/tools/git/</loc>
         <lastmod>2026-04-06</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/tools/leader-line</loc>
+        <loc>https://lionad.art/tools/leader-line/</loc>
         <lastmod>2026-07-21</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/tools/netease-sorter</loc>
+        <loc>https://lionad.art/tools/netease-sorter/</loc>
         <lastmod>2025-03-16</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/tools/use-scrollbar</loc>
+        <loc>https://lionad.art/tools/use-scrollbar/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/logo_1280x640.png</image:loc>
@@ -703,7 +727,7 @@
             <image:loc>https://github.com/Lionad-Morotar/use-scrollbar/actions/workflows/ci-on-release.yml/badge.svg?branch=release</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://img.shields.io/github/license/Lionad-Morotar/use-scrollbar</image:loc>
+            <image:loc>https://img.shields.io/github/license/Lionad-Morotar/use-scrollbar/</image:loc>
         </image:image>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/compare-1.png</image:loc>
@@ -716,61 +740,316 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/tools/vscode-for-extension</loc>
+        <loc>https://lionad.art/tools/vscode-for-extension/</loc>
         <lastmod>2026-07-21</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/flows/_forty-two/_cloud-take</loc>
+        <loc>https://lionad.art/_achieved/2018-10/noname/</loc>
+        <lastmod>2025-02-17</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2019-05/reactive-in-150loc/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/flows/_forty-two/as-human</loc>
+        <loc>https://lionad.art/_achieved/2019-06/messy-in-two-years/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/flows/_forty-two/black-sun</loc>
+        <loc>https://lionad.art/_achieved/2019-06/teditor/</loc>
+        <lastmod>2026-06-27</lastmod>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/teditor/2019-05-06-01-10-43.png</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2019-07/chrome-image-lazyload/</loc>
+        <lastmod>2026-06-27</lastmod>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/chrome-image-lazyload/2019-04-23-01-30-25.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/chrome-image-lazyload/2019-04-23-00-45-26.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/chrome-image-lazyload/2019-04-23-01-37-31.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/chrome-image-lazyload/2019-04-23-01-31-00.png</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2019-07/welcome/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2019-09/a-letter-of-silience/</loc>
+        <lastmod>2026-06-27</lastmod>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/a-letter-of-silience/2019-09-01-13-20-06_1440.jpg</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2019-09/chaos/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2019-09/free/</loc>
+        <lastmod>2026-06-27</lastmod>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/free/1569148020278_1440.jpg</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2019-09/secret-feelings/</loc>
+        <lastmod>2025-02-17</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2019-11/css-interesting/</loc>
+        <lastmod>2026-06-27</lastmod>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/css-interesting/2019-11-21-02-03-38.gif</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2020-03/learn-from-an-evening-in-southwold/</loc>
+        <lastmod>2026-06-27</lastmod>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200319/browser_c5Q2Z8gnR9.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200319/browser_a5aNdMBsJV.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200319/browser_79GatmjU32.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200319/2020-03-19-14-20-58.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200319/h6yxZsWcU3.gif</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200319/browser_0pEYpYHqlu.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200319/2020-03-19-09-31-44.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200319/2020-03-19-14-08-01.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200319/2020-03-19-14-12-32.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200319/2020-03-19-15-39-43.png</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2020-03/misleading-and-assumptions/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2020-04/9-css-chart/</loc>
+        <lastmod>2026-06-27</lastmod>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/K0L1Ov1rMI.gif</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/ureSLEWBCZ.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/1DlfMqAvJH.gif</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/-1.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/Cq4jhBX0QD.gif</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/browser_TdDhrdE1kJ.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/4yjR5DrBgy.gif</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/KkRVqm20Qd.gif</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/browser_leZw7Ch43e.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/lALUw0IGT2.gif</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/browser_OK4VHnjq1J.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/tLBNQ2phFI.gif</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/uhhDQH3g3L.gif</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/rstkkpB6P1.gif</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/browser_Uufg8gfFWn.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200415/TIM20200416035604.jpg</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2020-04/p5/</loc>
+        <lastmod>2026-06-27</lastmod>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/p5/2020-04-03-10-48-22_1440.png</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2020-05/js-module-history/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2020-05/type-check/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2020-06/punctuations/</loc>
+        <lastmod>2026-06-27</lastmod>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200619/browser_06_20_003.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200619/browser_06_20_012.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200619/browser_06_20_013.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200619/06_20_007.gif</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2020-06/zebra-puzzle/</loc>
+        <lastmod>2026-06-27</lastmod>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/200621/%25pn_06_23_024.gif</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2020-08/helmet-and-security/</loc>
+        <lastmod>2026-06-27</lastmod>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20200816000544.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20200817134940.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20200815220758.png</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2020-10/noname/</loc>
+        <lastmod>2025-02-17</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2020-12/js-100/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2021-01/anysort-1th/</loc>
+        <lastmod>2026-06-27</lastmod>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20210110192313.png?w=30</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20210110194331.png?w=70</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20210110194551.png?w=70</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20210110234658.png</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2021-01/escape-from-mysticism/</loc>
+        <lastmod>2026-06-27</lastmod>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20210104021646.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20210104154225.png</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2021-01/the-art-of-mysticism/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2021-10/processing/</loc>
+        <lastmod>2025-02-17</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/_achieved/2022-10/flex-in-flex/</loc>
+        <lastmod>2025-02-17</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/flows/_forty-two/_cloud-take/</loc>
+        <lastmod>2026-06-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/flows/_forty-two/as-human/</loc>
+        <lastmod>2026-10-14</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/flows/_forty-two/black-sun/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20260618173544657.png</image:loc>
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/flows/_forty-two/blind-sight</loc>
+        <loc>https://lionad.art/flows/_forty-two/blind-sight/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/flows/_forty-two/dark-room</loc>
+        <loc>https://lionad.art/flows/_forty-two/dark-room/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/flows/_forty-two/mature-child</loc>
+        <loc>https://lionad.art/flows/_forty-two/mature-child/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_architecture/awade</loc>
+        <loc>https://lionad.art/source-code/_architecture/awade/</loc>
         <lastmod>2025-03-19</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/202503200044256.png?w=50</image:loc>
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_cpp/kingdb</loc>
+        <loc>https://lionad.art/source-code/_cpp/kingdb/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_es/array-slice</loc>
+        <loc>https://lionad.art/source-code/_es/array-slice/</loc>
         <lastmod>2024-02-16</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_es/object-assign</loc>
+        <loc>https://lionad.art/source-code/_es/object-assign/</loc>
         <lastmod>2024-03-30</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/element-plus</loc>
+        <loc>https://lionad.art/source-code/_js/element-plus/</loc>
         <lastmod>2026-09-28</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/element-ui</loc>
+        <loc>https://lionad.art/source-code/_js/element-ui/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/p0xBBOijBB.gif</image:loc>
@@ -780,23 +1059,23 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/jquery</loc>
+        <loc>https://lionad.art/source-code/_js/jquery/</loc>
         <lastmod>2024-02-16</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/lodash</loc>
+        <loc>https://lionad.art/source-code/_js/lodash/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/nuxt-ui-v2</loc>
+        <loc>https://lionad.art/source-code/_js/nuxt-ui-v2/</loc>
         <lastmod>2026-01-08</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/nuxt-ui-v3</loc>
+        <loc>https://lionad.art/source-code/_js/nuxt-ui-v3/</loc>
         <lastmod>2025-03-31</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/reka-ui</loc>
+        <loc>https://lionad.art/source-code/_js/reka-ui/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/202503200719585.png?type=mac</image:loc>
@@ -818,38 +1097,38 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/vue-error-boundary</loc>
+        <loc>https://lionad.art/source-code/_js/vue-error-boundary/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20201013110407.png</image:loc>
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/vue2-source</loc>
+        <loc>https://lionad.art/source-code/_js/vue2-source/</loc>
         <lastmod>2025-03-10</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_module/fast-deep-equal</loc>
+        <loc>https://lionad.art/source-code/_module/fast-deep-equal/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_module/get-intrinsic</loc>
+        <loc>https://lionad.art/source-code/_module/get-intrinsic/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_module/html5shiv</loc>
+        <loc>https://lionad.art/source-code/_module/html5shiv/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_module/is-online</loc>
+        <loc>https://lionad.art/source-code/_module/is-online/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_node/node-watch</loc>
+        <loc>https://lionad.art/source-code/_node/node-watch/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_ts/type-challenges</loc>
+        <loc>https://lionad.art/source-code/_ts/type-challenges/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20220419133258.png</image:loc>
@@ -859,7 +1138,7 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_ts/typescript-compiler</loc>
+        <loc>https://lionad.art/source-code/_ts/typescript-compiler/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/202507120154134.png</image:loc>
@@ -881,11 +1160,11 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_ts/utility-types</loc>
+        <loc>https://lionad.art/source-code/_ts/utility-types/</loc>
         <lastmod>2025-06-29</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/external/202609/24/design-engineering-maggie-appleton</loc>
+        <loc>https://lionad.art/external/202609/24/design-engineering-maggie-appleton/</loc>
         <lastmod>2026-10-11</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/260924-illo-sketch-to-jig-v2.jpg</image:loc>
@@ -904,7 +1183,7 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/external/202609/28/paid-to-learn-me</loc>
+        <loc>https://lionad.art/external/202609/28/paid-to-learn-me/</loc>
         <lastmod>2026-10-11</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/260929-paid-learn-01.jpg</image:loc>
@@ -914,53 +1193,61 @@
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/external/202610/11/openai-math-dev-privacy</loc>
+        <loc>https://lionad.art/external/202610/11/openai-math-dev-privacy/</loc>
         <lastmod>2026-10-11</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/261011-openai-math-cover.jpg</image:loc>
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/browser-extension/canvas-blocker</loc>
+        <loc>https://lionad.art/external/202610/13/bun-rust-three-months/</loc>
+        <lastmod>2026-10-14</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/external/202610/30/pichai-io-2026-agentic-era/</loc>
+        <lastmod>2026-10-30</lastmod>
+    </url>
+    <url>
+        <loc>https://lionad.art/source-code/_js/browser-extension/canvas-blocker/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/jquery/no-conflict</loc>
+        <loc>https://lionad.art/source-code/_js/jquery/no-conflict/</loc>
         <lastmod>2024-02-16</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/lodash/template</loc>
+        <loc>https://lionad.art/source-code/_js/lodash/template/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/vue2-source/global-api</loc>
+        <loc>https://lionad.art/source-code/_js/vue2-source/global-api/</loc>
         <lastmod>2025-03-10</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/vue2-source/observer</loc>
+        <loc>https://lionad.art/source-code/_js/vue2-source/observer/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/20200810100326.png?w=70</image:loc>
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/vue2-source/parser</loc>
+        <loc>https://lionad.art/source-code/_js/vue2-source/parser/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/vue2-source/scoped-css</loc>
+        <loc>https://lionad.art/source-code/_js/vue2-source/scoped-css/</loc>
         <lastmod>2026-06-27</lastmod>
         <image:image>
             <image:loc>https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/scoped-css/browser_fYMdZDAMsI.png</image:loc>
         </image:image>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/vue2-source/test-kit</loc>
+        <loc>https://lionad.art/source-code/_js/vue2-source/test-kit/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
     <url>
-        <loc>https://lionad.art/source-code/_js/vue2-source/utils</loc>
+        <loc>https://lionad.art/source-code/_js/vue2-source/utils/</loc>
         <lastmod>2026-06-27</lastmod>
     </url>
 </urlset>
-<!-- XML Sitemap generated by @nuxtjs/sitemap v7.6.0 at 2026-10-12T09:39:08.867Z -->
+<!-- XML Sitemap generated by @nuxtjs/sitemap v7.6.0 at 2026-12-24T16:21:05.911Z -->

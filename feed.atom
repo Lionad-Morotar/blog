@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://lionad.art</id>
     <title>仿生狮子</title>
-    <updated>2026-10-12T09:37:07.519Z</updated>
+    <updated>2026-12-24T16:18:13.631Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>lionad</name>
@@ -388,5 +388,23 @@
         <updated>2026-10-10T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[OpenAI 宣布突破纳维-斯托克斯问题，却被数学家巴克马斯特指控拿他未发表的研究去训练模型。一年积累一周被复制的恐惧，开发者其实太熟悉了。]]></summary>
         <published>2026-10-10T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bun 重写三个月后：时间挤掉了叙事里的水分]]></title>
+        <id>https://lionad.art/external/202610/13/bun-rust-three-months</id>
+        <link href="https://lionad.art/external/202610/13/bun-rust-three-months"/>
+        <link rel="enclosure" href="https://lionad.art/images/cover-placeholder.png" type="image/png"/>
+        <updated>2026-10-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[7 月 Jarred 与 Kelley 的争论里，技术论点被语气骂战淹没。三个月后 v1.4.0 到 v1.4.3 的公开数据逐项复核：靶心兑现了，营销归因蒸发了，双方各有失实。]]></summary>
+        <published>2026-10-14T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[皮查伊的 I/O 2026：agent 能自己干多久，成了新的能力刻度]]></title>
+        <id>https://lionad.art/external/202610/30/pichai-io-2026-agentic-era</id>
+        <link href="https://lionad.art/external/202610/30/pichai-io-2026-agentic-era"/>
+        <link rel="enclosure" href="https://lionad.art/images/cover-placeholder.png" type="image/png"/>
+        <updated>2026-10-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[这段视频在 X 上流传时被包装成"皮查伊谈为什么最好的工程师不再逐行写代码"。它其实是 Google I/O 2026 主题演讲的前半段，29 分 29 秒，2026 年 5 月 19 日，主题叫"Welcome to the agentic Gemini era"。推文那句话在演讲里找不到出处。]]></summary>
+        <published>2026-10-30T00:00:00.000Z</published>
     </entry>
 </feed>

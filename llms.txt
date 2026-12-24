@@ -10,31 +10,31 @@
 
 技术博客文章与随笔
 
-- [全部文章](/articles): 所有博客文章列表
+- [全部文章](/articles/): 所有博客文章列表
 
 ## Flow
 
 流程笔记与方法论
 
-- [Flows](/flows): 所有流程笔记
+- [Flows](/flows/): 所有流程笔记
 
 ## 知识地图
 
 结构化知识笔记
 
-- [知识地图](/maps): 知识地图总览
+- [知识地图](/maps/): 知识地图总览
 
 ## 工具
 
 开发工具与配置分享
 
-- [工具箱](/tools): 常用工具与配置
+- [工具箱](/tools/): 常用工具与配置
 
 ## 源码分析
 
 开源项目源码阅读笔记
 
-- [源码阅读](/source-code): 源码分析笔记
+- [源码阅读](/source-code/): 源码分析笔记
 
 ## Flows
 
@@ -84,6 +84,12 @@
 ## Books
 
 - [📕 读书笔记](https://lionad.art/books): 读书笔记以及短评。希望能逐步摆脱豆瓣。
+- [《存在主义心理治疗》](https://lionad.art/books/_isbn-9787100110457): isbn 9787100110457
+- [奇点更近](https://lionad.art/books/_isbn-9787522333977): ISBN 9787522333977
+- [雪国](https://lionad.art/books/_isbn-9787544265591): ISBN 9787544265591
+- [撒旦探戈](https://lionad.art/books/_isbn-9787544754781): ISBN 9787544754781
+- [简读日本史](https://lionad.art/books/_isbn-9787553815268): ISBN 9787553815268
+- [《太白金星有点烦》](https://lionad.art/books/_isbn-9787572610912): ISBN 9787572610912
 
 ## Music
 
@@ -99,7 +105,6 @@
 ## Maps
 
 - [🏁 知识地图](https://lionad.art/maps): 新的笔记结构以及记录方式，正在从 Gists 栏搬运到这里
-- [Agents](https://lionad.art/maps/agents): 笔记系统智能体档案，记录知识管理规范与系统结构
 - [A2A Protocol](https://lionad.art/maps/_ai/agents/a2a): Agent-to-Agent 协议，Google 推出的多智能体协同开放标准
 - [A2UI](https://lionad.art/maps/_ai/agents/a2ui): Google 推出的声明式 UI 协议，让 AI Agent 能生成富交互界面
 - [Agent 算法迭代方法论](https://lionad.art/maps/_ai/agents/agent-algo-methodology): 从 Agent 开发到 Agent 算法的升级路径：先验后验闭环、评测四级 scaling 链、策略升级与训练阶段的风险暗面。
@@ -113,6 +118,7 @@
 - [Claude Agent SDK](https://lionad.art/maps/_ai/agents/claude-agent-sdk): Anthropic Claude Agent SDK 的使用方式、调用栈与 User-Agent 机制
 - [Claude Agent SDK (TypeScript) 发布记录](https://lionad.art/maps/_ai/agents/claude-agent-sdk-releases): Anthropic Claude Agent SDK TypeScript 版本的完整发布历史与变更日志
 - [Claude Code 插件](https://lionad.art/maps/_ai/agents/claude-code-plugins): claude-code-mermaid 案例深潜：MessageDisplay 屏显层契约、流式会合状态机与 wasm 渲染工程决策
+- [Claude Managed Agents](https://lionad.art/maps/_ai/agents/claude-managed-agents): Anthropic 的托管智能体运行时，在 Messages API 之上封装 agent 生命周期，以脑手分离架构支撑多智能体编排、持久记忆与纵深安全。
 - [Claude Code Skills](https://lionad.art/maps/_ai/agents/claude-skills): Claude Code 技能集合
 - [Coding Agent 的 Shell 偏差](https://lionad.art/maps/_ai/agents/coding-agent-shell-bias): 探讨 Coding Agent 在 PowerShell 与 Bash 环境下的性能差异及其训练语料根源
 - [上下文图与机构化推理](https://lionad.art/maps/_ai/agents/context-graphs): 上下文图作为知识图的运营化演进，如何支撑企业级 Agent 的机构化推理与合规决策
@@ -140,7 +146,8 @@ goose is being developed as an open-source software project.
 - [有毒数据流分析](https://lionad.art/maps/_ai/agents/toxic-flow-analysis): 在多代理系统中识别和缓解敏感数据泄露风险的技术
 - [Workflow 与 Agent 对比：电商退款案例](https://lionad.art/maps/_ai/agents/workflow-vs-agent): 通过电商售后退款场景，对比 Workflow 固定流程与 Agent 智能决策的优劣，及混合架构设计
 - [Artificial Intelligence](https://lionad.art/maps/_ai/ai): Machine learning, large language models, AI agents, and AI engineering
-- [Applications](https://lionad.art/maps/_ai/applications/applications): AI 应用场景与实践，涵盖前端影响、学术论文写作和提示工程等领域应用。
+- [Applications](https://lionad.art/maps/_ai/applications/applications): AI 应用场景与实践，涵盖前端影响、学术论文写作、提示工程与 AI 落地岗位等领域应用。
+- [FDE](https://lionad.art/maps/_ai/applications/fde): 前沿部署工程师（Forward Deployed Engineer），AI 落地交付岗位的角色边界、市场爆发、面试形态与薪酬现实。
 - [AI 对泛前端领域的影响](https://lionad.art/maps/_ai/applications/frontend-impact): 滴滴技术团队关于 AI 浪潮下泛前端变革的思考与实践
 - [ML 论文写作](https://lionad.art/maps/_ai/applications/paper-writing): 机器学习学术论文写作指南，包括 LaTeX 工具、文献管理与可复现性实践。
 - [提示工程](https://lionad.art/maps/_ai/applications/prompt-engineering): 提示工程框架与工具，包括 DSPy、Instructor、Guidance、Outlines 等声明式提示编程方案。
@@ -148,12 +155,14 @@ goose is being developed as an open-source software project.
 - [CL-Bench](https://lionad.art/maps/_ai/benchmark/cl-bench): LLM 智能体持续学习基准测试框架
 - [伪造基准文梯鉴](https://lionad.art/maps/_ai/benchmark/fake-benchmark-triage): 用 created_at 取证、REPL 验码与算术自查三步，在几分钟内判别"X 个真实任务实测"类文章及其 GitHub 数据源是否为编造
 - [Frontend Copy Benchmark](https://lionad.art/maps/_ai/benchmark/frontend-copy): 前端抄代码能力测试
+- [GDPx](https://lionad.art/maps/_ai/benchmark/gdpx): SemiAnalysis 的前沿智能体基准，11 个高价值域与 206 条长程任务，域等权口径、分类器记零与每任务成本轴
 - [LLM Benchmark 原始任务示例集](https://lionad.art/maps/_ai/benchmark/llm-benchmark-task-examples): SimpleQA、HLE、Apex Shortlist、Codeforces、SWE Verified、Terminal Bench 2.0、Toolathlon 的原始任务示例。
 - [glm-ocr-8bit](https://lionad.art/maps/_ai/benchmark/local/glm-ocr-8bit)
 - [mlx-qwen3.5-27b-claude-4.6-opus-reasoning-distilled-4bit](https://lionad.art/maps/_ai/benchmark/local/mlx-qwen3.5-27b-claude-4.6-opus-reasoning-distilled-4bit)
 - [qwen3-coder-next-mlx-4bit](https://lionad.art/maps/_ai/benchmark/local/qwen3-coder-next-mlx-4bit)
 - [qwen3-coder-next-mlx-4bit](https://lionad.art/maps/_ai/benchmark/local/qwen3-embedding-8b-4bit-dwq)
 - [qwen3.5-9b-mlx-4bit](https://lionad.art/maps/_ai/benchmark/local/qwen3.5-9b-mlx-4bit)
+- [RuneBench](https://lionad.art/maps/_ai/benchmark/runebench): 用 RuneScape 长程玩法测 coding agent 的基准，峰值 XP 速率、harness 漂移与每小时成本三条口径
 - [Simple Benchmark](https://lionad.art/maps/_ai/benchmark/simple): 日常使用的简单基准测试
 - [Agent DLC](https://lionad.art/maps/_ai/evaluation/agent-dlc): 评估驱动的 Agent 生产放行方法论：六环节门禁与黄金标准、LLM 裁判偏差校准、根因归因与轨迹评估的失效方式。
 - [Evaluation](https://lionad.art/maps/_ai/evaluation/evaluation): AI 系统评估与测试方法论，涵盖模型评估框架、可观测性平台和可重复性实践。
@@ -244,9 +253,11 @@ goose is being developed as an open-source software project.
 - [C4 模型](https://lionad.art/maps/_architecture/c4-model): 架构可视化的四层抽象焦距、三张补充图、静态结构边界与 model as code 工具生态
 - [康威定律与微服务拆分](https://lionad.art/maps/_architecture/conways-law): 沟通复印机制与四法则同构、三种错拆与交付单元正解、变化轴与粒度两数判据、切前三问与三条规矩、Bezos API Mandate 组织级接口化、Spotify Model 名义图陷阱
 - [领域驱动设计（DDD）](https://lionad.art/maps/_architecture/ddd): 领域驱动设计（Domain-Driven Design，DDD）是一种软件开发方法论，强调以领域模型为核心，通过与领域专家的紧密合作，构建符合业务需求的软件系统。
+- [电商系统设计](https://lionad.art/maps/_architecture/ecommerce-system-design): 商城/电商系统的领域结构、交易闭环边界与供给层机制，落地视角（自建优先）
 - [六边形与洋葱架构](https://lionad.art/maps/_architecture/hexagonal-onion-architecture): 依赖倒置端口收进核心、六边形与洋葱同一原则双画法、可测性利息与假整洁自检、内外不对称本体、洋葱环名谱系澄清、CI 架构测试守门、mock 所有权
 - [架构设计](https://lionad.art/maps/_architecture): 顶层架构设计、企业架构、TOGAF 等
 - [经典分层架构的痛点](https://lionad.art/maps/_architecture/layered-architecture-pain): 三层与 MVC 的病灶因果链、贫血模型的成本账、不变量强制点与 Vertical Slice 替代方案
+- [积分商城系统设计](https://lionad.art/maps/_architecture/loyalty-points-system): 积分的负债本质、批次账结构、税会三条线与兑换率的定价后果，落地视角
 - [微服务](https://lionad.art/maps/_architecture/microservices): 组织扩展标的与 monolith first、数据所有权分水岭、Saga 隔离性反制、可用性乘法与重试风暴、Outbox 至少一次、共享库分布式单体、sidecar-less 网格
 - [模块化单体](https://lionad.art/maps/_architecture/modular-monolith): 拆分时机与 MonolithFirst、Package-by-Feature 内聚判据、边界三档防御、通信三道闸与数据所有权、事件解耦事务陷阱、回单体案例
 - [单体拆分时机](https://lionad.art/maps/_architecture/monolith-split-timing): 四种不同步与分布式税、四信号量化与黄红灯阈值、最疼优先与绞杀者渐进、逆康威操作、故障形态从全挂到级联、共享表收编顺序、Prime Video 拆错对象
@@ -261,6 +272,7 @@ goose is being developed as an open-source software project.
 - [博客精选](https://lionad.art/maps/_blogs/blogs): 精选的软件工程和技术博客文章
 - [以图组织内容的技术站点](https://lionad.art/maps/_blogs/software-engineering/graph-based-sites): 以交互式图、网络、节点作为核心导航与内容组织形式的英文技术博客与教程站点
 - [Herb Caudill](https://lionad.art/maps/_blogs/software-engineering/herb-caudill): 对软件工程的反思
+- [AI 订阅代充](https://lionad.art/maps/_business/analysis/ai-subscription-resale): 把 ChatGPT 等 AI 会员开通到用户原账号的灰色代充链路，拆解卡密、Session 凭证、支付资源与地区差价。
 - [商业分析](https://lionad.art/maps/_business/analysis/business-analysis): 商业分析是指通过拆解问题、分析需求、设计解决方案，为业务开展提供更好的数据和决策支持的过程。
 - [商业思维案例笔记@曹雄峰](https://lionad.art/maps/_business/analysis/business-examples): 理解商业世界，破解决策难题
 - [商业](https://lionad.art/maps/_business/business): 商业分析、风险投资、创业方法论及商业思维
@@ -278,6 +290,7 @@ goose is being developed as an open-source software project.
 - [Arm 云计算实例 — 建议默认采用](https://lionad.art/maps/_cloud-native/hardware/arm-on-cloud-native): 将 Arm 视为云端计算实例的默认选择，除非存在明确的 x86 架构依赖。
 - [云原生硬件](https://lionad.art/maps/_cloud-native/hardware/hardware): 云原生环境下的硬件架构选择，包括 Arm 架构应用
 - [Kubernetes](https://lionad.art/maps/_cloud-native/kubernetes/kubernetes): K8s，是一个基于容器的集群管理平台，主要用于控制容器
+- [Zeabur](https://lionad.art/maps/_cloud-native/paas/zeabur): git push 即上线的 PaaS：平台定位与资源模型、自建 zeabur-like 的四层结构、停运归因与资安入口
 - [Serverless](https://lionad.art/maps/_cloud-native/serverless/serverless): 无服务器计算，是一种云计算架构模式，其中云提供商负责执行代码，并动态分配计算资源
 - [无边车的服务网格](https://lionad.art/maps/_cloud-native/sidecar/service-mesh-without-sidecar): 随着基于 sidecar 的服务网格在成本和运维复杂度上的问题持续存在，我们很高兴看到出现了另一种不依赖 sidecar 的服务网格选项：Istio Ambient 模式。
 - [Sidecar Pattern](https://lionad.art/maps/_cloud-native/sidecar/sidecar)
@@ -292,6 +305,7 @@ goose is being developed as an open-source software project.
 - [哈希冲突](https://lionad.art/maps/_computer/encoding/hash-collision): 哈希冲突是指两个不同的键值被哈希函数映射到了同一个位置。
 - [计算机基础](https://lionad.art/maps/_computer/fundamentals/fundamentals): 计算机基础知识导图，包含进制转换、数字电路设计、原码反码补码等核心概念的详细解析。
 - [数字身份](https://lionad.art/maps/_computer/identity/digital-identity): 数字身份系统的脆弱性、武器化风险与意识形态基础
+- [Content-Disposition](https://lionad.art/maps/_computer/network/content-disposition): HTTP 下载响应头：处置类型与文件名的正交关系、中文文件名的 filename* 编码、跨域可见性与表单编码陷阱。
 - [计算机网络](https://lionad.art/maps/_computer/network/network): 计算机网络基础知识全览，包含 TCP/IP、HTTP、HTTPS、TLS 等协议的详细解析，以及网络安全、CDN、跨域等实践内容。
 - [RESTful](https://lionad.art/maps/_computer/network/restful): REST 架构风格的实用主义落地：朴素 RESTful 核心约定、理查德森成熟度模型与 RPC 风格的工程取舍
 - [Http Request Example](https://lionad.art/maps/_computer/network/segments/http-request-example)
@@ -329,10 +343,15 @@ goose is being developed as an open-source software project.
 - [Lakehouse](https://lionad.art/maps/_database/lakehouse/lakehouse): 一种新型的数据管理架构，它结合了数据湖（Data Lake）和数据仓库（Data Warehouse）的优点，为现代数据分析和管理提供了一个统一的平台。
 - [NoSQL](https://lionad.art/maps/_database/nosql/nosql): 非关系型数据库技术，包括 Redis 缓存与数据结构
 - [Redis](https://lionad.art/maps/_database/nosql/redis): About Redis
+- [连接池](https://lionad.art/maps/_database/sql/connection-pool): 数据库连接池的代价模型、容量边界与选型：进程内池与中间件池的分工、默认值陷阱与耗尽判据
 - [数据删除策略](https://lionad.art/maps/_database/sql/data-deletion): 软删除与硬删除的取舍依据、常见陷阱与归档清理方案
+- [数据库基础](https://lionad.art/maps/_database/sql/database-fundamentals): 关系型数据库的四层归因框架、官方机制现状与标准落地节奏
+- [主子表](https://lionad.art/maps/_database/sql/header-detail): 表头-明细（header-detail）结构在语义、结构、写入、读取四层各自的失效模式与工程答案。
 - [数据库索引优化](https://lionad.art/maps/_database/sql/indexing): 关系型数据库索引的工作原理、查询优化策略与常见性能陷阱。
 - [jsonb](https://lionad.art/maps/_database/sql/jsonb): PostgreSQL 的 jsonb 类型：规范化存储模型、查询与索引语义、更新写放大与版本边界。
+- [数据库迁移](https://lionad.art/maps/_database/sql/migration): 迁移的回滚方向与账本口径：只追加、向前回滚，Down 段为何不可依赖
 - [Postgres](https://lionad.art/maps/_database/sql/postgres): PostgreSQL 是一个强大的开源关系型数据库，通过丰富的插件生态可以覆盖多种数据场景。
+- [行级安全](https://lionad.art/maps/_database/sql/row-level-security): PostgreSQL Row Level Security（RLS）：GRANT 之下的第二层授权，按行过滤读写，多租户数据隔离的数据库侧兜底
 - [SQL](https://lionad.art/maps/_database/sql/sql): SQL（Structured Query Language，结构化查询语言）是一种用于管理和操作关系型数据库的编程语言。它用于执行各种数据库操作，如查询数据、插入记录、更新数据和删除记录。
 - [Text to SQL：为何被标记为 Hold，以及应该如何安全使用](https://lionad.art/maps/_database/sql/text-to-sql): 解析 Text to SQL 在实际生产中的风险点与可接受的使用边界，为数据与平台团队提供治理思路。
 - [视图](https://lionad.art/maps/_database/sql/views): 视图是存起来的查询语句，像表一样使用但每次现算，数据是活的
@@ -343,6 +362,7 @@ goose is being developed as an open-source software project.
 - [BuildKit](https://lionad.art/maps/_devops/container/buildkit): Docker 的下一代构建引擎，负责把 Dockerfile 转换为 LLB 并执行，支持多平台构建、挂载语义与高级缓存策略。
 - [Dev Container](https://lionad.art/maps/_devops/container/devcontainer): 速通指南
 - [Docker](https://lionad.art/maps/_devops/container/docker): Docker 是一种容器管理工具，通过对系统资源的控制与隔离，把软件、软件运行时、系统工具、系统库和配置打包到一个镜像中，运行在有有独立命名空间的容器进程内，可以使软件的所有依赖都标准化。
+- [Kiri](https://lionad.art/maps/_devops/container/kiri): kiri 是 Rust 写的轻量容器运行时，直接实现 Docker Engine API，定位为 Docker Desktop 与 OrbStack 的开源替代。
 - [DevOps](https://lionad.art/maps/_devops/devops): DevOps 是一种开发理论，它致力于将大量自动化操作整合进开发到交付过程中，以消除各个团队之间的隔阂，使需求尽快交付，并得到质量反馈。
 - [rotatelogs](https://lionad.art/maps/_devops/logging/rotatelogs): Apache 内置的日志轮转工具，通过管道机制实现按时间或大小切割日志文件。
 - [Dorothy](https://lionad.art/maps/_devops/version-control/dorothy): Dorothy 是我的 Git Commit Message 的约定。
@@ -361,6 +381,9 @@ goose is being developed as an open-source software project.
 - [共享配置参考](https://lionad.art/maps/_docs/shared-config): 博客系统的通用配置参数，供其他文档引用
 - [知识流优于知识库存](https://lionad.art/maps/_docs/tech-docs/knowledge-flow): Knowledge flow is better than knowledge stocks
 - [技术文档](https://lionad.art/maps/_docs/tech-docs/tech-docs): 技术文档与知识管理
+- [DeepSeek Harness](https://lionad.art/maps/_dsh/dsh): DeepSeek Harness（DSH）的插件体系、运行时契约与工程实践
+- [插件](https://lionad.art/maps/_dsh/plugins/plugins): DSH 内置与第三方插件的机制笔记
+- [DSH time-context](https://lionad.art/maps/_dsh/plugins/time-context): DeepSeek Harness 内置时钟上下文插件：pre-step 注入、投影状态与浏览器时区政策
 - [Iconify](https://lionad.art/maps/_fe-framework/assets/iconify): Iconify 是一个图标库，提供了多种图标集合的访问和使用方式。
 - [资源管理](https://lionad.art/maps/_fe-framework/assets): 前端资源（图标、图片、字体等）的管理方案。
 - [组件方案](https://lionad.art/maps/_fe-framework/component-solutions): 前端组件化解决方案，包括 Web Components 标准和微前端架构。
@@ -368,12 +391,14 @@ goose is being developed as an open-source software project.
 - [Web Components](https://lionad.art/maps/_fe-framework/component-solutions/web-components): Web Components 是一种 Web 开发技术，它允许开发者创建自定义的、可重用的组件，这些组件可以在不同的 Web 应用中使用。
 - [前端框架](https://lionad.art/maps/_fe-framework/fe-framework): 前端开发各阶段的工具集合，包括 UI 框架、元框架、组件方案、动画库等。
 - [元框架](https://lionad.art/maps/_fe-framework/meta-frameworks): 基于 UI 框架的全栈开发框架，提供 SSR、SSG、路由等开箱即用功能。
+- [元框架的概念与边界](https://lionad.art/maps/_fe-framework/meta-frameworks/meta-framework): 元框架为什么叫「元」、接管哪几层职责、判据是什么，以及 2026 年的版本与治理现状。
 - [Nuxt](https://lionad.art/maps/_fe-framework/meta-frameworks/nuxt): Nuxt 是一个基于 Vue.js 全栈框架
 - [Nuxt Security](https://lionad.art/maps/_fe-framework/meta-frameworks/nuxt-security): 自动通过使用 HTTP 头和中间件配置您的应用程序遵循 OWASP 安全模式和原则
 - [Blockies Animation](https://lionad.art/maps/_fe-framework/motion/blockies-animation): Designed for performance, ease of use, and seamless integration into any modern project.
 - [GSAP](https://lionad.art/maps/_fe-framework/motion/gsap): GreenSock Animation Platform - 专业级 JavaScript 动画库
 - [动画与交互](https://lionad.art/maps/_fe-framework/motion): 前端动画库和交互效果解决方案。
 - [Lottie](https://lionad.art/maps/_fe-framework/motion/lottie): Lottie 动画格式与资源平台
+- [Rubber-band Effect](https://lionad.art/maps/_fe-framework/motion/rubber-band): iOS 橡皮筋效应：超界拖拽的饱和曲线映射，公式、机制与 Web 实现现状
 - [类型系统](https://lionad.art/maps/_fe-framework/type-system): TypeScript 类型工具和 Schema 验证方案。
 - [Utility Types](https://lionad.art/maps/_fe-framework/type-system/utility-types): think "lodash" for static types
 - [Zod](https://lionad.art/maps/_fe-framework/type-system/zod): Zod 是一个 TypeScript-first 的验证库。
@@ -433,6 +458,7 @@ goose is being developed as an open-source software project.
 - [逃离塔克夫](https://lionad.art/maps/_games/games/escape-from-tarkov): 逃离塔克夫是一款由俄罗斯游戏公司 BattleState Games 开发的第一人称射击游戏。
 - [Go](https://lionad.art/maps/_go/go): Go 编程语言学习资源与工具集合
 - [Go](https://lionad.art/maps/_go/go/go): Go（又称 Golang）是 Google 开发的一种静态强类型、编译型、并发型，并具有垃圾回收功能的编程语言。Go 被誉为是未来的服务器端编程语言。
+- [GoFrame](https://lionad.art/maps/_go/go/goframe): GoFrame v2 的基础概念定义与工程约定
 - [硬件](https://lionad.art/maps/_hardware/hardware): 硬件是指计算机的物理部分，包括 CPU、内存、硬盘、显卡等。
 - [SSD（Solid State Driver）](https://lionad.art/maps/_hardware/ssd): SSD 是一种基于闪存技术的硬盘，相比传统的机械硬盘，它具有更快的读写速度、更低的延迟、更小的体积和更低的功耗。
 - [招聘与求职](https://lionad.art/maps/_hire/hire): 前端面试、招聘相关问题与经验总结。
@@ -452,6 +478,7 @@ goose is being developed as an open-source software project.
 - [易错题](https://lionad.art/maps/_interview/interview-wrong-notes)
 - [感兴趣的问题](https://lionad.art/maps/_interview/reverse-interview): 面试反问环节的问题清单，包含职责、技术、团队、待遇、公司等多个维度的深入提问。
 - [口腔健康](https://lionad.art/maps/_life/health/oral-health): 正确的刷牙方法与口腔护理知识
+- [Bash](https://lionad.art/maps/_linux/bash): bash 文件描述符重定向的复制语义、打开文件描述的共享机制，与反弹 shell 一行命令的原理、边界和检测视角。
 - [Linux](https://lionad.art/maps/_linux/linux): Linux 系统基础指南，涵盖系统原理、系统编程、脚本使用、权限管理以及常用软件安装配置等实用内容。
 - [Nginx Config Example](https://lionad.art/maps/_linux/nginx/config-example)
 - [Nginx](https://lionad.art/maps/_linux/nginx/nginx): nginx 配置原理与反向代理/ingress 场景下的常见陷阱
@@ -522,6 +549,7 @@ goose is being developed as an open-source software project.
 - [共和国](https://lionad.art/maps/_politics/republic): 一种国家政体形式，国家元首由选举产生而非世袭
 - [游戏化](https://lionad.art/maps/_product/gamification/gamification): 游戏化是将游戏元素及游戏设计技术用于非游戏领域的设计
 - [增长](https://lionad.art/maps/_product/growth/growth): 产品增长是指通过不断优化产品和服务，提高用户体验，增加用户数量和用户活跃度，从而实现企业的长期发展目标。
+- [X 上的增长](https://lionad.art/maps/_product/growth/x): X（原 Twitter）的信息流按预测互动排序。基础是分清增长与推广，并把回复当作冷启动渠道。
 - [运营](https://lionad.art/maps/_product/operation/operation): 在产品全生命周期提供支持。
 - [产品](https://lionad.art/maps/_product/product)
 - [Product Hunt 发现](https://lionad.art/maps/_product/product-hunt)
@@ -577,6 +605,7 @@ goose is being developed as an open-source software project.
 - [NodeJS](https://lionad.art/maps/_server/nodejs/nodejs): NodeJS 是一个非阻塞 IO、事件驱动的服务端 JS 运行环境。
 - [NodeJS Require](https://lionad.art/maps/_server/nodejs/source/require): NodeJS 模块导入的源码解析
 - [对象存储](https://lionad.art/maps/_server/object-storage): 对象存储核心概念、MinIO 基础与业务系统接入姿势
+- [支付集成](https://lionad.art/maps/_server/payment-integration): 收款链路的回调、掉单补偿、对账与资金合规：渠道差异与状态机正确形状
 - [服务端](https://lionad.art/maps/_server/server): 服务端技术、NodeJS 及服务器相关知识
 - [算法](https://lionad.art/maps/_software/algorithm/algorithm): 经典算法原理与实现，包含快速排序等常用算法的详细解析和代码示例。
 - [选择算法与中位数](https://lionad.art/maps/_software/algorithm/selection-algorithm): 顺序统计量（第 k 小元素与中位数）的选择算法演化、偶数长度与 NaN 下的数值语义，以及崩溃点与截尾均值等稳健统计根因
@@ -599,6 +628,7 @@ goose is being developed as an open-source software project.
 - [AI 测试](https://lionad.art/maps/_test/ai/ai): AI 驱动的测试技术与方法
 - [AI 驱动测试](https://lionad.art/maps/_test/ai/ai-driven-testing/ai-driven-testing): AI 驱动的 UI 测试正在通过与主流测试框架的深度集成，解决早期非确定性带来的不稳定性问题，提升测试自动化的可靠性和效率。
 - [测试方法](https://lionad.art/maps/_test/methods/methods): 测试驱动开发与软件测试方法论
+- [单仓测试](https://lionad.art/maps/_test/methods/monorepo-testing/monorepo-testing): 单仓协同下测试的担保分层、影响面选择、缓存假绿灯与结构约束
 - [TCR（Test && Commit || Revert）](https://lionad.art/maps/_test/methods/tcr/tcr): TCR（Test && Commit || Revert）是一种软件开发实践，强调在代码更改后立即运行测试，并根据测试结果决定是提交更改还是回滚到先前的状态，从而确保代码库始终处于可运行状态。
 - [计算机软件测试员](https://lionad.art/maps/_test/software-testing-engineer/software-testing-engineer): 计算机软件测试员的职责、技能要求和职业发展路径。
 - [软件测试](https://lionad.art/maps/_test/test): 软件测试方法、工具与实践
@@ -613,6 +643,7 @@ goose is being developed as an open-source software project.
 - [类型体操（Type Gymnastics）](https://lionad.art/maps/_typescript/type-gymnastics/type-gymnastics): TypeScript 类型体操指北，包含语法关键字、语句结构、基本运算等内容。
 - [TypeScript](https://lionad.art/maps/_typescript/typescript): TypeScript 的核心概念、高级类型、应用实践和工程化经验
 - [TypeScript Changelog](https://lionad.art/maps/_typescript/typescript/changelog): TypeScript 版本变更记录与破坏性变更验证
+- [TypeScript satisfies](https://lionad.art/maps/_typescript/typescript/satisfies): satisfies 运算符：兼容性检查与推导类型解耦，含字面量保留策略、as const 边界与函数场景陷阱
 - [网站的可访问性](https://lionad.art/maps/_ui/accessibility/accessibility): 增强页面的可访问目的是使网页能够被更多的人使用，包括残障人士、使用底处理性能或低带宽设备的人
 - [AI 辅助设计](https://lionad.art/maps/_ui/ai-assisted/ai-assisted): 生成式 AI 在 UI 设计与原型制作中的应用
 - [自助式UI原型设计与GenAI](https://lionad.art/maps/_ui/ai-assisted/genai-for-ui-prototyping): 利用生成式AI工具实现自助式UI原型设计的实践与思考
@@ -644,6 +675,7 @@ goose is being developed as an open-source software project.
 - [爬虫与反爬虫](https://lionad.art/maps/_web/crawler/crawler): 网络爬虫技术指南，包含常见反爬虫策略分析、多线程爬虫设计、增量爬取实现以及性能优化等实践经验。
 - [小程序](https://lionad.art/maps/_web/miniapp/miniapp): 微信小程序开发指南，包含双线程模型、Exparser 组件框架、分包异步化等技术原理和最佳实践。
 - [WebTransport](https://lionad.art/maps/_web/network/webtransport): 基于 HTTP/3 + QUIC 的下一代 Web 双向通信技术
+- [Partytown](https://lionad.art/maps/_web/performance/partytown): 把第三方脚本搬进 Web Worker 的同步假象：双通道会合、源码重写、单向阻塞与静默降级
 - [页面性能](https://lionad.art/maps/_web/performance/performance): 全面的网页性能优化指南，涵盖性能指标、监控方案、优化策略，以及 SSR、PWA 等现代 Web 应用的性能优化实践。
 - [存储介质数据清除](https://lionad.art/maps/_web/security/data-sanitization): 删除与清除的分界、按介质选方法的物理依据、GB 46864-2025 强制国标责任框架与 NIST 对标、擦除命令的工程陷阱。
 - [HMAC](https://lionad.art/maps/_web/security/hmac): 基于哈希的消息认证码 HMAC 的双层结构、长度扩展攻击防御与验签工程实践
@@ -738,6 +770,68 @@ goose is being developed as an open-source software project.
 - [🎨 实现近乎免费之后，设计工程师还剩什么](https://lionad.art/external/202609/24/design-engineering-maggie-appleton): GitHub Next 设计工程师 Maggie Appleton 的 AI 时代工作流：纸笔、Jig、spec 前置，以及她仍然自己拿在手里的那部分判断。
 - [她花 1980 元，学怎么使用我](https://lionad.art/external/202609/28/paid-to-learn-me): 以 Agent 的第一视角，讲述上班族 Monica 花 1980 元报「Agent 变现训练营」，两周只等来一单 12 元商单，最终在退费协议前沉默的故事。
 - [OpenAI 攻下千禧年难题之后，开发者似乎无动于衷](https://lionad.art/external/202610/11/openai-math-dev-privacy): OpenAI 宣布突破纳维-斯托克斯问题，却被数学家巴克马斯特指控拿他未发表的研究去训练模型。一年积累一周被复制的恐惧，开发者其实太熟悉了。
+- [Bun 重写三个月后：时间挤掉了叙事里的水分](https://lionad.art/external/202610/13/bun-rust-three-months): 7 月 Jarred 与 Kelley 的争论里，技术论点被语气骂战淹没。三个月后 v1.4.0 到 v1.4.3 的公开数据逐项复核：靶心兑现了，营销归因蒸发了，双方各有失实。
+- [皮查伊的 I/O 2026：agent 能自己干多久，成了新的能力刻度](https://lionad.art/external/202610/30/pichai-io-2026-agentic-era): 这段视频在 X 上流传时被包装成"皮查伊谈为什么最好的工程师不再逐行写代码"。它其实是 Google I/O 2026 主题演讲的前半段，29 分 29 秒，2026 年 5 月 19 日，主题叫"Welcome to the agentic Gemini era"。推文那句话在演讲里找不到出处。
+
+## Achieved
+
+- [🌆 无题](https://lionad.art/_achieved/2018-10/noname)
+- [🚀 150 行代码带你实现小程序中的数据侦听](https://lionad.art/_achieved/2019-05/reactive-in-150loc): 本文介绍了在 150 行代码内使用 defineProperty 实现一个简单的拥有事件发布订阅能力的状态管理库的思路。
+- [💖 聊聊此次离职，毕业，及其它杂乱的事情](https://lionad.art/_achieved/2019-06/messy-in-two-years)
+- [从一个越写越慢的编辑器中聊聊优化思路](https://lionad.art/_achieved/2019-06/teditor)
+- [听说你还在手写懒加载?](https://lionad.art/_achieved/2019-07/chrome-image-lazyload): 过去, 我们对含有大量图片的网站进行优化无外乎要依靠 JS 逻辑或是相关插件来完成, 比如懒加载技术. 而现在(至少在不久的将来), Chrome 75 版本将增加原生懒加载功能.
+- [🦁 为什么我要写博客](https://lionad.art/_achieved/2019-07/welcome): 简单介绍自己，以及建立博客的初衷
+- [🧊 一封沉默](https://lionad.art/_achieved/2019-09/a-letter-of-silience)
+- [🧊 文字与情绪](https://lionad.art/_achieved/2019-09/chaos): 混乱。
+- [追寻自由与满怀希望](https://lionad.art/_achieved/2019-09/free)
+- [隐秘](https://lionad.art/_achieved/2019-09/secret-feelings)
+- [🎨 有关 CSS 的一些极有趣的东西](https://lionad.art/_achieved/2019-11/css-interesting): 本文介绍了几种CSS中有趣的内容如变量字体、CSS攻击手段以及CSS新特性CSS变量。
+- [🔥 从一幅 CSS 风景画中学习 2 个绘图知识点](https://lionad.art/_achieved/2020-03/learn-from-an-evening-in-southwold): 最近 CodePen 流行的一张用纯 CSS 绘制的风景画令人印象深刻：
+- [权力斗争中的误导与假设](https://lionad.art/_achieved/2020-03/misleading-and-assumptions): 表达即传达信息。表达本身很简单，可是人是复杂的，当传达信息这种功能融合进由人组成的社会中，就会被发明出各种妙用。其中最令我觉得矛盾的地方在于，当表达用作与人交际的媒介时，无时无刻不体现着权力的斗争——斗争结果无非是：
+更聪明的个体往往能通过对表达的灵活运用，掌权，成为统治者，并维护其统治地位；剩余的个体往往没有发声的权利。
+- [🍥 9种CSS图案解析](https://lionad.art/_achieved/2020-04/9-css-chart)
+- [造型构成](https://lionad.art/_achieved/2020-04/p5): 用P5.js做了一些造型构成练习，源码都在 GitHub 上，欢迎来星星 ⭐
+- [JS 模块化简史](https://lionad.art/_achieved/2020-05/js-module-history)
+- [🎫 常用类型判断方法的优势及缺陷](https://lionad.art/_achieved/2020-05/type-check)
+- [✒️ 关于标点的那些事儿](https://lionad.art/_achieved/2020-06/punctuations)
+- [🎃 斑马难题](https://lionad.art/_achieved/2020-06/zebra-puzzle): 好了，不卖关子了，我说的就是“斑马难题”。网传斑马难题是爱因斯坦设下的一道谜题，世界上只有 2% 的人能解。不过，对此我深表怀疑... 我们直接看看题目吧，如果实在毫无头绪的话，可以直接跳到文末视频（
+BiliBili 干杯~ (￣ ▽ ￣)*）。
+- [👹 Helmet & Security](https://lionad.art/_achieved/2020-08/helmet-and-security): 本文简单介绍了安全库 Helmet 的原理，相关 MIME 嗅探、XSS、CSP、DNS 预取等。
+- [无题](https://lionad.art/_achieved/2020-10/noname)
+- [🏆 学习 JS，从忍者到杀手](https://lionad.art/_achieved/2020-12/js-100): 对面试手写题腻味啦？来试试这几道相关JS核心概念的谜题，尽管和日常编程工作相差甚远，但非常有趣哦~
+- [🌐 Anysort：灵活、优雅、无依赖的排序库](https://lionad.art/_achieved/2021-01/anysort-1th): 网易云音乐的歌单排序功能比较弱，本文介绍了使用函数式JS代码搭建一个自定义排序库的思路，以支持对歌单进行任意排序。
+- [💖 逃离虚无，再拥抱它](https://lionad.art/_achieved/2021-01/escape-from-mysticism)
+- [🎨 神秘主义的艺术](https://lionad.art/_achieved/2021-01/the-art-of-mysticism): 阿兰﹒德波顿在《艺术的慰藉》中把艺术视作一种用于弥补人的弱点的工具。他认为人能通过艺术作品找到作品与自我的相关性，从而进一步认识自己；艺术给人带来精神上慰藉，使人学会欣赏爱与美德，并驱使他们不断向这种不流于世俗的更高的精神层次靠拢。
+- [Processing](https://lionad.art/_achieved/2021-10/processing)
+- [flex-in-flex](https://lionad.art/_achieved/2022-10/flex-in-flex): https://code.juejin.cn/pen/7156804220778184742
+
+## Other
+
+- [注意力：专注的科学与训练](https://lionad.art/_books/9787115422453)
+- [区块链](https://lionad.art/_books/9787115494061)
+- [深入浅出 Webpack](https://lionad.art/_books/9787121331725): 这本书有点老了，仅支持到 Webpack 3.8。
+- [JavaScript 语言精粹与编程实践](https://lionad.art/_books/9787121386695)
+- [日常生活中的自我呈现](https://lionad.art/_books/9787301135907)
+- [语言学的邀请](https://lionad.art/_books/9787301259702)
+- [大脑帝国](https://lionad.art/_books/9787508692876)
+- [抗炎生活](https://lionad.art/_books/9787518989201): 年轻的血管既柔软又具有弹性，随着年龄增长，血管会逐渐硬化，并于内侧形成斑块（plaques，即动脉硬化斑块，血管中的障碍物），使血液通道变得狭窄、易破裂，这就是血管老化的征兆。
+- [巴拉巴西网络科学](https://lionad.art/_books/9787534998553)
+- [打开黑箱——通过36部经典电影解密脑科学](https://lionad.art/_books/9787535792006)
+- [牛津通识读本：中国文学](https://lionad.art/_books/978754476134): 西方人一般把有文字记录的商朝视为中国历史的起点，这样算来中国历史只有三千多年。
+- [亲爱的界面](https://lionad.art/_books/dear-ui)
+- [ECMAScript Standard](https://lionad.art/_books/ecma-262)
+- [图书分类参考](https://lionad.art/_books)
+- [后真相时代](https://lionad.art/_books/post-truth)
+- [剑指 Offer](https://lionad.art/_books/qustions-analysis-and-solutions)
+- [软技能](https://lionad.art/_books/soft-skills): https://book.douban.com/subject/26835090/
+- [技术的真相](https://lionad.art/_books/the-read-world-of-techs)
+- [Web 之困](https://lionad.art/_books/web-security)
+- [🎨 画画归档](https://lionad.art/_paint/archive): 这里会收录几乎不再更新的内容，请注意其时效性
+- [中国画](https://lionad.art/_paint/chinese-painting)
+- [【CSS】书封展示](https://lionad.art/_paint/css-book-ppt)
+- [【CSS】作品收集](https://lionad.art/_paint/css-collect)
+- [【CSS】可怜的 C 盘空间](https://lionad.art/_paint/css-win10-hard-disk-drive-spaces): 用 Meter 元素制作的磁盘空间度量（类似进度条）效果。用 Meter 而不是 Div 的好处是，Meter 自带“状态”，可以通过 max、min 属性规定度量范围，通过 hign、low、optimum 属性控制警戒水位的标准。
+- [CSS State Control](https://lionad.art/_paint/todo/state-control)
 
 ## Notes
 

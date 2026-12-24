@@ -510,6 +510,30 @@
             },
             "date_modified": "2026-10-10T00:00:00.000Z",
             "date_published": "2026-10-10T00:00:00.000Z"
+        },
+        {
+            "id": "https://lionad.art/external/202610/13/bun-rust-three-months",
+            "content_html": "7 月 Jarred 与 Kelley 的争论里，技术论点被语气骂战淹没。三个月后 v1.4.0 到 v1.4.3 的公开数据逐项复核：靶心兑现了，营销归因蒸发了，双方各有失实。",
+            "url": "https://lionad.art/external/202610/13/bun-rust-three-months",
+            "title": "Bun 重写三个月后：时间挤掉了叙事里的水分",
+            "image": {
+                "url": "https://lionad.art/images/cover-placeholder.png",
+                "type": "image/png"
+            },
+            "date_modified": "2026-10-14T00:00:00.000Z",
+            "date_published": "2026-10-14T00:00:00.000Z"
+        },
+        {
+            "id": "https://lionad.art/external/202610/30/pichai-io-2026-agentic-era",
+            "content_html": "这段视频在 X 上流传时被包装成\"皮查伊谈为什么最好的工程师不再逐行写代码\"。它其实是 Google I/O 2026 主题演讲的前半段，29 分 29 秒，2026 年 5 月 19 日，主题叫\"Welcome to the agentic Gemini era\"。推文那句话在演讲里找不到出处。",
+            "url": "https://lionad.art/external/202610/30/pichai-io-2026-agentic-era",
+            "title": "皮查伊的 I/O 2026：agent 能自己干多久，成了新的能力刻度",
+            "image": {
+                "url": "https://lionad.art/images/cover-placeholder.png",
+                "type": "image/png"
+            },
+            "date_modified": "2026-10-30T00:00:00.000Z",
+            "date_published": "2026-10-30T00:00:00.000Z"
         }
     ]
 }

@@ -4,7 +4,7 @@
         <title>仿生狮子</title>
         <link>https://lionad.art</link>
         <description>Lionad 的博客，关于前端、科学、Flow 与笔记</description>
-        <lastBuildDate>Mon, 12 Oct 2026 09:37:07 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 16:18:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <copyright>CC BY-NC-SA 4.0</copyright>
@@ -343,6 +343,22 @@
             <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[OpenAI 宣布突破纳维-斯托克斯问题，却被数学家巴克马斯特指控拿他未发表的研究去训练模型。一年积累一周被复制的恐惧，开发者其实太熟悉了。]]></description>
             <enclosure length="0" type="image/jpeg" url="https://mgear-image.oss-cn-shanghai.aliyuncs.com/image/other/261011-openai-math-cover.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Bun 重写三个月后：时间挤掉了叙事里的水分]]></title>
+            <link>https://lionad.art/external/202610/13/bun-rust-three-months</link>
+            <guid isPermaLink="false">https://lionad.art/external/202610/13/bun-rust-three-months</guid>
+            <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[7 月 Jarred 与 Kelley 的争论里，技术论点被语气骂战淹没。三个月后 v1.4.0 到 v1.4.3 的公开数据逐项复核：靶心兑现了，营销归因蒸发了，双方各有失实。]]></description>
+            <enclosure length="0" type="image/png" url="https://lionad.art/images/cover-placeholder.png"/>
+        </item>
+        <item>
+            <title><![CDATA[皮查伊的 I/O 2026：agent 能自己干多久，成了新的能力刻度]]></title>
+            <link>https://lionad.art/external/202610/30/pichai-io-2026-agentic-era</link>
+            <guid isPermaLink="false">https://lionad.art/external/202610/30/pichai-io-2026-agentic-era</guid>
+            <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[这段视频在 X 上流传时被包装成"皮查伊谈为什么最好的工程师不再逐行写代码"。它其实是 Google I/O 2026 主题演讲的前半段，29 分 29 秒，2026 年 5 月 19 日，主题叫"Welcome to the agentic Gemini era"。推文那句话在演讲里找不到出处。]]></description>
+            <enclosure length="0" type="image/png" url="https://lionad.art/images/cover-placeholder.png"/>
         </item>
     </channel>
 </rss>
